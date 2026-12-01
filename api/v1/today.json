@@ -1,6 +1,6 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-01T00:11:58Z",
+ "generated_at": "2026-12-01T11:32:35Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
@@ -268,7 +268,7 @@
  },
  "rebound": {
   "date": "2026-12-01",
-  "coins_on_radar": 77,
+  "coins_on_radar": 79,
   "definition": "Top-200 coins down 25%+ over 30 days. comeback_score = rank (0-100) among today's declining coins of the model's chance to get back to the price of 30 days ago within 60 days.",
   "verdicts": {
    "comeback": "top 30% of comeback scores",
@@ -284,8 +284,8 @@
     "comeback_score": 99.4,
     "change_30d_pct": -27.75,
     "from_90d_high_pct": -60.05,
-    "rise_needed_to_recover_pct": 38.33,
-    "price": 0.25037372218402926
+    "rise_needed_to_recover_pct": 33.05,
+    "price": 0.26031123300776776
    },
    {
     "symbol": "USELESS",
@@ -295,8 +295,8 @@
     "comeback_score": 98.1,
     "change_30d_pct": -34.3,
     "from_90d_high_pct": -75.89,
-    "rise_needed_to_recover_pct": 54.85,
-    "price": 0.08204562995228235
+    "rise_needed_to_recover_pct": 40.4,
+    "price": 0.09049049638429177
    },
    {
     "symbol": "SAND",
@@ -306,228 +306,239 @@
     "comeback_score": 96.8,
     "change_30d_pct": -25.79,
     "from_90d_high_pct": -55.96,
-    "rise_needed_to_recover_pct": 34.94,
-    "price": 0.034248391557535736
+    "rise_needed_to_recover_pct": 34.34,
+    "price": 0.034400612867120754
    },
    {
     "symbol": "ATH",
     "name": "Aethir",
     "cmc_slug": "aethir",
     "verdict": "comeback",
-    "comeback_score": 95.5,
+    "comeback_score": 95.6,
     "change_30d_pct": -26.48,
     "from_90d_high_pct": -52.58,
-    "rise_needed_to_recover_pct": 36.08,
-    "price": 0.0036870538397721945
+    "rise_needed_to_recover_pct": 34.32,
+    "price": 0.003735243188365552
    },
    {
     "symbol": "DEEP",
     "name": "DeepBook Protocol",
     "cmc_slug": "deepbook-protocol",
     "verdict": "comeback",
-    "comeback_score": 94.2,
+    "comeback_score": 94.3,
     "change_30d_pct": -26.73,
     "from_90d_high_pct": -52.3,
-    "rise_needed_to_recover_pct": 36.91,
-    "price": 0.011609053036927114
+    "rise_needed_to_recover_pct": 33.87,
+    "price": 0.01187255228528799
+   },
+   {
+    "symbol": "CHIP",
+    "name": "USD.AI",
+    "cmc_slug": "usd-ai",
+    "verdict": "comeback",
+    "comeback_score": 93.0,
+    "change_30d_pct": -31.23,
+    "from_90d_high_pct": -57.4,
+    "rise_needed_to_recover_pct": 38.9,
+    "price": 0.03046701717534992
    },
    {
     "symbol": "FARTCOIN",
     "name": "Fartcoin",
     "cmc_slug": "fartcoin",
     "verdict": "comeback",
-    "comeback_score": 92.9,
+    "comeback_score": 91.8,
     "change_30d_pct": -30.38,
     "from_90d_high_pct": -59.39,
-    "rise_needed_to_recover_pct": 45.06,
-    "price": 0.08262711953790657
+    "rise_needed_to_recover_pct": 40.1,
+    "price": 0.08555390058825428
    },
    {
     "symbol": "IMX",
     "name": "Immutable",
     "cmc_slug": "immutable-x",
     "verdict": "comeback",
-    "comeback_score": 91.6,
+    "comeback_score": 90.5,
     "change_30d_pct": -25.08,
     "from_90d_high_pct": -53.92,
-    "rise_needed_to_recover_pct": 33.48,
-    "price": 0.09203002444323571
+    "rise_needed_to_recover_pct": 30.7,
+    "price": 0.09399049057930783
    },
    {
     "symbol": "STRK",
     "name": "Starknet",
     "cmc_slug": "starknet-token",
     "verdict": "comeback",
-    "comeback_score": 90.3,
+    "comeback_score": 89.2,
     "change_30d_pct": -32.89,
     "from_90d_high_pct": -75.94,
-    "rise_needed_to_recover_pct": 49.33,
-    "price": 0.029585141131939056
+    "rise_needed_to_recover_pct": 54.29,
+    "price": 0.02863524723277032
    },
    {
     "symbol": "S",
     "name": "Sonic",
     "cmc_slug": "sonic",
     "verdict": "comeback",
-    "comeback_score": 89.0,
+    "comeback_score": 88.0,
     "change_30d_pct": -28.44,
     "from_90d_high_pct": -53.1,
-    "rise_needed_to_recover_pct": 40.85,
-    "price": 0.02839051916738121
+    "rise_needed_to_recover_pct": 40.93,
+    "price": 0.02837500403047306
+   },
+   {
+    "symbol": "RED",
+    "name": "RedStone",
+    "cmc_slug": "redstone",
+    "verdict": "comeback",
+    "comeback_score": 86.7,
+    "change_30d_pct": -27.62,
+    "from_90d_high_pct": -45.03,
+    "rise_needed_to_recover_pct": 33.39,
+    "price": 0.10310704691318305
    },
    {
     "symbol": "ZEN",
     "name": "Horizen",
     "cmc_slug": "horizen",
     "verdict": "comeback",
-    "comeback_score": 87.7,
+    "comeback_score": 85.4,
     "change_30d_pct": -29.23,
     "from_90d_high_pct": -54.8,
-    "rise_needed_to_recover_pct": 41.54,
-    "price": 3.7520711118901713
+    "rise_needed_to_recover_pct": 38.62,
+    "price": 3.8310589980947416
    },
    {
     "symbol": "KMNO",
     "name": "Kamino",
     "cmc_slug": "kamino-finance",
     "verdict": "comeback",
-    "comeback_score": 86.4,
+    "comeback_score": 84.2,
     "change_30d_pct": -28.64,
     "from_90d_high_pct": -53.44,
-    "rise_needed_to_recover_pct": 40.32,
-    "price": 0.023321899934339783
+    "rise_needed_to_recover_pct": 36.69,
+    "price": 0.02394099600878227
    },
    {
     "symbol": "SUPER",
     "name": "SuperVerse",
     "cmc_slug": "superverse",
     "verdict": "comeback",
-    "comeback_score": 85.1,
+    "comeback_score": 82.9,
     "change_30d_pct": -31.32,
     "from_90d_high_pct": -55.68,
-    "rise_needed_to_recover_pct": 46.26,
-    "price": 0.11487394988728135
+    "rise_needed_to_recover_pct": 44.0,
+    "price": 0.11667783515881587
    },
    {
     "symbol": "PLUME",
     "name": "Plume",
     "cmc_slug": "plume",
     "verdict": "comeback",
-    "comeback_score": 83.8,
+    "comeback_score": 81.6,
     "change_30d_pct": -30.76,
     "from_90d_high_pct": -52.81,
-    "rise_needed_to_recover_pct": 45.66,
-    "price": 0.0106139797846214
+    "rise_needed_to_recover_pct": 41.38,
+    "price": 0.010935120000418559
    },
    {
     "symbol": "0G",
     "name": "0G",
     "cmc_slug": "zero-gravity",
     "verdict": "comeback",
-    "comeback_score": 82.5,
+    "comeback_score": 80.4,
     "change_30d_pct": -39.1,
     "from_90d_high_pct": -68.28,
-    "rise_needed_to_recover_pct": 65.74,
-    "price": 0.10292157508129351
+    "rise_needed_to_recover_pct": 61.05,
+    "price": 0.10591815120655489
    },
    {
     "symbol": "CHZ",
     "name": "Chiliz",
     "cmc_slug": "chiliz",
     "verdict": "comeback",
-    "comeback_score": 81.2,
+    "comeback_score": 79.1,
     "change_30d_pct": -28.71,
     "from_90d_high_pct": -49.47,
-    "rise_needed_to_recover_pct": 40.33,
-    "price": 0.00865215078337141
+    "rise_needed_to_recover_pct": 37.12,
+    "price": 0.008854929029595586
    },
    {
     "symbol": "1INCH",
     "name": "1inch",
     "cmc_slug": "1inch",
     "verdict": "comeback",
-    "comeback_score": 79.9,
+    "comeback_score": 77.8,
     "change_30d_pct": -30.3,
     "from_90d_high_pct": -47.77,
-    "rise_needed_to_recover_pct": 43.77,
-    "price": 0.05577797976159812
+    "rise_needed_to_recover_pct": 40.08,
+    "price": 0.057246906297736815
    },
    {
     "symbol": "BONK",
     "name": "Bonk",
     "cmc_slug": "bonk1",
     "verdict": "comeback",
-    "comeback_score": 78.6,
+    "comeback_score": 76.6,
     "change_30d_pct": -25.92,
     "from_90d_high_pct": -44.88,
-    "rise_needed_to_recover_pct": 35.41,
-    "price": 2.1505882811727714e-06
+    "rise_needed_to_recover_pct": 33.36,
+    "price": 2.183564510382056e-06
    },
    {
     "symbol": "AR",
     "name": "Arweave",
     "cmc_slug": "arweave",
     "verdict": "comeback",
-    "comeback_score": 77.3,
+    "comeback_score": 75.3,
     "change_30d_pct": -29.32,
     "from_90d_high_pct": -53.42,
-    "rise_needed_to_recover_pct": 41.81,
-    "price": 2.2275647855924823
+    "rise_needed_to_recover_pct": 37.59,
+    "price": 2.296015331357128
    },
    {
     "symbol": "DYDX",
     "name": "dYdX",
     "cmc_slug": "dydx-chain",
     "verdict": "comeback",
-    "comeback_score": 76.0,
+    "comeback_score": 74.1,
     "change_30d_pct": -32.61,
     "from_90d_high_pct": -53.21,
-    "rise_needed_to_recover_pct": 49.09,
-    "price": 0.07118605820959092
+    "rise_needed_to_recover_pct": 46.35,
+    "price": 0.07251825923617862
    },
    {
     "symbol": "MET",
     "name": "Meteora",
     "cmc_slug": "meteora",
     "verdict": "comeback",
-    "comeback_score": 74.7,
+    "comeback_score": 72.8,
     "change_30d_pct": -38.48,
     "from_90d_high_pct": -61.21,
-    "rise_needed_to_recover_pct": 62.03,
-    "price": 0.17500179961384316
+    "rise_needed_to_recover_pct": 60.5,
+    "price": 0.17666513454045915
    },
    {
     "symbol": "CFX",
     "name": "Conflux",
     "cmc_slug": "conflux-network",
     "verdict": "comeback",
-    "comeback_score": 73.4,
+    "comeback_score": 71.5,
     "change_30d_pct": -28.63,
     "from_90d_high_pct": -50.13,
-    "rise_needed_to_recover_pct": 40.24,
-    "price": 0.033485921525710845
+    "rise_needed_to_recover_pct": 38.46,
+    "price": 0.03391591683201277
    },
    {
     "symbol": "PONS",
     "name": "Pons",
     "cmc_slug": "pons",
     "verdict": "comeback",
-    "comeback_score": 72.1,
+    "comeback_score": 70.3,
     "change_30d_pct": -47.85,
     "from_90d_high_pct": -86.79,
-    "rise_needed_to_recover_pct": 93.41,
-    "price": 0.11960879404253602
-   },
-   {
-    "symbol": "ENS",
-    "name": "Ethereum Name Service",
-    "cmc_slug": "ethereum-name-service",
-    "verdict": "comeback",
-    "comeback_score": 70.8,
-    "change_30d_pct": -30.48,
-    "from_90d_high_pct": -52.64,
-    "rise_needed_to_recover_pct": 43.91,
-    "price": 3.395714077444928
+    "rise_needed_to_recover_pct": 87.8,
+    "price": 0.12317796148474268
    }
   ]
  }
