@@ -1,6 +1,6 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-02T09:11:57Z",
+ "generated_at": "2026-12-02T11:32:36Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
@@ -284,8 +284,8 @@
     "comeback_score": 99.4,
     "change_30d_pct": -29.85,
     "from_90d_high_pct": -73.34,
-    "rise_needed_to_recover_pct": 40.27,
-    "price": 0.09377248723644746
+    "rise_needed_to_recover_pct": 46.09,
+    "price": 0.09003511448186051
    },
    {
     "symbol": "EDGE",
@@ -295,8 +295,8 @@
     "comeback_score": 98.1,
     "change_30d_pct": -26.47,
     "from_90d_high_pct": -59.14,
-    "rise_needed_to_recover_pct": 34.56,
-    "price": 0.25867089235054275
+    "rise_needed_to_recover_pct": 35.26,
+    "price": 0.25732733437288463
    },
    {
     "symbol": "PEAQ",
@@ -306,8 +306,8 @@
     "comeback_score": 96.9,
     "change_30d_pct": -25.64,
     "from_90d_high_pct": -49.17,
-    "rise_needed_to_recover_pct": 31.58,
-    "price": 0.02382006217009352
+    "rise_needed_to_recover_pct": 34.44,
+    "price": 0.023313394181150717
    },
    {
     "symbol": "SAND",
@@ -317,8 +317,8 @@
     "comeback_score": 95.6,
     "change_30d_pct": -26.15,
     "from_90d_high_pct": -56.25,
-    "rise_needed_to_recover_pct": 36.05,
-    "price": 0.033917405783529565
+    "rise_needed_to_recover_pct": 37.21,
+    "price": 0.0336286642818528
    },
    {
     "symbol": "DEEP",
@@ -328,8 +328,8 @@
     "comeback_score": 94.4,
     "change_30d_pct": -26.1,
     "from_90d_high_pct": -51.45,
-    "rise_needed_to_recover_pct": 34.62,
-    "price": 0.011913803245372133
+    "rise_needed_to_recover_pct": 35.7,
+    "price": 0.011819406206058978
    },
    {
     "symbol": "AXS",
@@ -339,8 +339,8 @@
     "comeback_score": 93.1,
     "change_30d_pct": -25.09,
     "from_90d_high_pct": -52.61,
-    "rise_needed_to_recover_pct": 33.25,
-    "price": 0.6448281640436749
+    "rise_needed_to_recover_pct": 34.57,
+    "price": 0.6385077524440673
    },
    {
     "symbol": "ATH",
@@ -350,8 +350,8 @@
     "comeback_score": 91.9,
     "change_30d_pct": -27.89,
     "from_90d_high_pct": -53.66,
-    "rise_needed_to_recover_pct": 40.03,
-    "price": 0.0035699471675153874
+    "rise_needed_to_recover_pct": 40.39,
+    "price": 0.003560834717962166
    },
    {
     "symbol": "IMX",
@@ -361,8 +361,8 @@
     "comeback_score": 90.6,
     "change_30d_pct": -25.69,
     "from_90d_high_pct": -54.38,
-    "rise_needed_to_recover_pct": 32.29,
-    "price": 0.09270263569390268
+    "rise_needed_to_recover_pct": 34.66,
+    "price": 0.09106613507361117
    },
    {
     "symbol": "PLUME",
@@ -372,8 +372,8 @@
     "comeback_score": 89.4,
     "change_30d_pct": -29.37,
     "from_90d_high_pct": -53.07,
-    "rise_needed_to_recover_pct": 43.13,
-    "price": 0.01053286346262468
+    "rise_needed_to_recover_pct": 43.73,
+    "price": 0.010488866488876617
    },
    {
     "symbol": "FET",
@@ -383,8 +383,8 @@
     "comeback_score": 88.1,
     "change_30d_pct": -25.75,
     "from_90d_high_pct": -52.7,
-    "rise_needed_to_recover_pct": 33.48,
-    "price": 0.12126120132784382
+    "rise_needed_to_recover_pct": 34.24,
+    "price": 0.1205748570576797
    },
    {
     "symbol": "LPT",
@@ -394,8 +394,8 @@
     "comeback_score": 86.9,
     "change_30d_pct": -25.48,
     "from_90d_high_pct": -41.97,
-    "rise_needed_to_recover_pct": 34.34,
-    "price": 1.0538740791674137
+    "rise_needed_to_recover_pct": 35.13,
+    "price": 1.0477350060337898
    },
    {
     "symbol": "FARTCOIN",
@@ -405,8 +405,8 @@
     "comeback_score": 85.6,
     "change_30d_pct": -31.65,
     "from_90d_high_pct": -59.23,
-    "rise_needed_to_recover_pct": 44.83,
-    "price": 0.08462620112328699
+    "rise_needed_to_recover_pct": 45.84,
+    "price": 0.08404337311248519
    },
    {
     "symbol": "ZEN",
@@ -416,8 +416,8 @@
     "comeback_score": 84.4,
     "change_30d_pct": -28.61,
     "from_90d_high_pct": -54.51,
-    "rise_needed_to_recover_pct": 39.08,
-    "price": 3.809514450116136
+    "rise_needed_to_recover_pct": 39.82,
+    "price": 3.7892025492805526
    },
    {
     "symbol": "S",
@@ -427,8 +427,8 @@
     "comeback_score": 83.1,
     "change_30d_pct": -30.04,
     "from_90d_high_pct": -54.66,
-    "rise_needed_to_recover_pct": 43.69,
-    "price": 0.027514432269414826
+    "rise_needed_to_recover_pct": 44.75,
+    "price": 0.027313922581513175
    },
    {
     "symbol": "KMNO",
@@ -438,52 +438,52 @@
     "comeback_score": 81.9,
     "change_30d_pct": -28.43,
     "from_90d_high_pct": -53.8,
-    "rise_needed_to_recover_pct": 40.04,
-    "price": 0.023119604911242077
-   },
-   {
-    "symbol": "0G",
-    "name": "0G",
-    "cmc_slug": "zero-gravity",
-    "verdict": "comeback",
-    "comeback_score": 80.6,
-    "change_30d_pct": -38.53,
-    "from_90d_high_pct": -68.56,
-    "rise_needed_to_recover_pct": 64.24,
-    "price": 0.10196185391474218
+    "rise_needed_to_recover_pct": 41.44,
+    "price": 0.02289172923230621
    },
    {
     "symbol": "STRK",
     "name": "Starknet",
     "cmc_slug": "starknet-token",
     "verdict": "comeback",
-    "comeback_score": 79.4,
+    "comeback_score": 80.6,
     "change_30d_pct": -36.07,
     "from_90d_high_pct": -77.82,
-    "rise_needed_to_recover_pct": 58.82,
-    "price": 0.026912969962894384
+    "rise_needed_to_recover_pct": 61.27,
+    "price": 0.026504175345913768
    },
    {
     "symbol": "AR",
     "name": "Arweave",
     "cmc_slug": "arweave",
     "verdict": "comeback",
-    "comeback_score": 78.1,
+    "comeback_score": 79.4,
     "change_30d_pct": -27.75,
     "from_90d_high_pct": -52.82,
-    "rise_needed_to_recover_pct": 39.18,
-    "price": 2.248858857675142
+    "rise_needed_to_recover_pct": 39.19,
+    "price": 2.2487009003987217
    },
    {
     "symbol": "MET",
     "name": "Meteora",
     "cmc_slug": "meteora",
     "verdict": "comeback",
-    "comeback_score": 76.9,
+    "comeback_score": 78.1,
     "change_30d_pct": -37.99,
     "from_90d_high_pct": -60.88,
-    "rise_needed_to_recover_pct": 60.52,
-    "price": 0.17676864950790314
+    "rise_needed_to_recover_pct": 60.37,
+    "price": 0.1769324320769114
+   },
+   {
+    "symbol": "DYDX",
+    "name": "dYdX",
+    "cmc_slug": "dydx-chain",
+    "verdict": "comeback",
+    "comeback_score": 76.9,
+    "change_30d_pct": -31.85,
+    "from_90d_high_pct": -53.16,
+    "rise_needed_to_recover_pct": 46.68,
+    "price": 0.07160374873758688
    },
    {
     "symbol": "CHZ",
@@ -493,8 +493,8 @@
     "comeback_score": 75.6,
     "change_30d_pct": -27.45,
     "from_90d_high_pct": -48.64,
-    "rise_needed_to_recover_pct": 37.86,
-    "price": 0.008794445593514293
+    "rise_needed_to_recover_pct": 39.24,
+    "price": 0.008707712922247007
    },
    {
     "symbol": "CFX",
@@ -504,8 +504,8 @@
     "comeback_score": 74.4,
     "change_30d_pct": -27.75,
     "from_90d_high_pct": -50.41,
-    "rise_needed_to_recover_pct": 39.09,
-    "price": 0.033162925158749086
+    "rise_needed_to_recover_pct": 39.81,
+    "price": 0.032990253454268405
    },
    {
     "symbol": "BONK",
@@ -515,8 +515,8 @@
     "comeback_score": 73.1,
     "change_30d_pct": -27.35,
     "from_90d_high_pct": -45.71,
-    "rise_needed_to_recover_pct": 34.83,
-    "price": 2.1689234075054987e-06
+    "rise_needed_to_recover_pct": 34.62,
+    "price": 2.17232008593048e-06
    },
    {
     "symbol": "DASH",
@@ -526,8 +526,8 @@
     "comeback_score": 71.9,
     "change_30d_pct": -25.63,
     "from_90d_high_pct": -50.01,
-    "rise_needed_to_recover_pct": 34.36,
-    "price": 35.93722342268028
+    "rise_needed_to_recover_pct": 35.59,
+    "price": 35.6099904725384
    },
    {
     "symbol": "SUPER",
@@ -537,8 +537,8 @@
     "comeback_score": 70.6,
     "change_30d_pct": -33.81,
     "from_90d_high_pct": -56.15,
-    "rise_needed_to_recover_pct": 50.67,
-    "price": 0.11448646698291369
+    "rise_needed_to_recover_pct": 51.7,
+    "price": 0.11370449870437968
    }
   ]
  }
