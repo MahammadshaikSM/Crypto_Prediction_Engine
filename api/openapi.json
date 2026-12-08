@@ -53,10 +53,24 @@
     }
    }
   },
+  "/api/v1/patterns.json": {
+   "get": {
+    "summary": "Pattern Watch",
+    "description": "Coins matching written-down patterns today (parabolic runs, blow-off tops, holding up in a crash), each pattern's backtest, and every alert's grade.",
+    "responses": {
+     "200": {
+      "description": "JSON document",
+      "content": {
+       "application/json": {}
+      }
+     }
+    }
+   }
+  },
   "/api/v1/watchlist.json": {
    "get": {
-    "summary": "Stock watchlist",
-    "description": "23 US stocks also traded as crypto perpetuals: daily stats, the experimental weekly top-5 call and its graded record.",
+    "summary": "Stock & ETF watchlist",
+    "description": "23 US stocks also traded as crypto perpetuals: daily stats, the experimental weekly top-5 call and its graded record; plus daily stats for 52 Anthropic, AI and sector ETFs.",
     "responses": {
      "200": {
       "description": "JSON document",

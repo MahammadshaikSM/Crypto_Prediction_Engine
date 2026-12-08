@@ -9,7 +9,9 @@ Daily run (Yahoo Finance daily closes, same source as stock_tracker.py):
      watchlist.py and record the top 5 with their Friday prices.
   4. Grade every call whose next Friday close is in: the 5 picks in equal weight (minus costs) vs the
      watchlist average, SPY and QQQ.
-  5. Write watchlist_data.json and watchlist.html.
+  5. ETFs (watchlist.ETF_GROUPS): the same daily stats plus 1-year / since-launch change and fees. Display only:
+     ETFs never enter the weekly call.
+  6. Write watchlist_data.json and watchlist.html.
 
 Calls are experimental: the rule showed no proven edge in testing (backtest/watchlist_results.json).
 """
@@ -35,7 +37,8 @@ NAMES = {
 
 def download():
     import yfinance as yf
-    raw = yf.download(wl.TICKERS + wl.BENCHMARKS, period="2y", auto_adjust=True, progress=False)
+    tickers = list(dict.fromkeys(wl.TICKERS + wl.BENCHMARKS + wl.ETFS))
+    raw = yf.download(tickers, period="2y", auto_adjust=True, progress=False)
     return raw["Close"].dropna(how="all"), raw["Volume"].dropna(how="all")
 
 
@@ -45,9 +48,11 @@ def rsi14(s):
     return 100.0 if l == 0 else float(100 - 100 / (1 + g / l))
 
 
-def stats(px, vol):
+def stats(px, vol, tickers=None):
     rows = []
-    for t in wl.TICKERS + wl.BENCHMARKS:
+    for t in tickers or wl.TICKERS + wl.BENCHMARKS:
+        if t not in px:
+            continue
         s = px[t].dropna()
         if len(s) < 6:
             continue
@@ -55,13 +60,26 @@ def stats(px, vol):
         v = vol[t].dropna()
         rows.append(dict(
             ticker=t, name=NAMES.get(t, t), benchmark=t in wl.BENCHMARKS, close=float(s.iloc[-1]), as_of=str(s.index[-1].date()),
-            d1=chg(1), w1=chg(5), m1=chg(21), m3=chg(63), rsi=rsi14(s) if len(s) > 15 else None,
+            d1=chg(1), w1=chg(5), m1=chg(21), m3=chg(63), y1=chg(252),
+            since=float(s.iloc[-1] / s.iloc[0] - 1), first=str(s.index[0].date()), rsi=rsi14(s) if len(s) > 15 else None,
             from_high=float(s.iloc[-1] / s.iloc[-252:].max() - 1),
             above50=bool(s.iloc[-1] > s.iloc[-50:].mean()) if len(s) >= 50 else None,
             above200=bool(s.iloc[-1] > s.iloc[-200:].mean()) if len(s) >= 200 else None,
             vol_vs_20d=float(v.iloc[-1] / v.iloc[-21:-1].mean()) if len(v) > 21 and v.iloc[-21:-1].mean() > 0 else None,
             history_days=len(s)))
     return rows
+
+
+def etf_rows(px, vol):
+    """One row per ETF in page order, with its group, leverage and fee. Funds with no prices yet are kept, marked as such."""
+    by = {r["ticker"]: r for r in stats(px, vol, wl.ETFS)}
+    out = []
+    for group, funds in wl.ETF_GROUPS:
+        for t, name, lev, fee, holds in funds:
+            r = dict(by.get(t) or dict(ticker=t, close=None))
+            r.update(ticker=t, name=name, group=group, leverage=lev, expense_ratio=fee, holds=holds, benchmark=False)
+            out.append(r)
+    return out
 
 
 def weekly_calls(state, px):
@@ -166,6 +184,50 @@ def news_section(state):
     earnings dates: Yahoo Finance. Headlines: Google News. None of this feeds the weekly call.</p>"""
 
 
+def etf_section(state):
+    rows = state.get("etfs") or []
+    if not rows:
+        return ""
+    cls = lambda x: "" if x is None else ("up" if x > 0 else "dn" if x < 0 else "")
+
+    def lev_tag(lev):
+        if lev == 1:
+            return ""
+        return f" <span class='tag hot'>{'&minus;' if lev < 0 else ''}{abs(lev)}&times; daily</span>"
+
+    def row(r):
+        name = f"<b>{esc(r['ticker'])}</b>{lev_tag(r['leverage'])}<small>{esc(r['name'])}</small><small class='holds'>{esc(r['holds'])}</small>"
+        fee = "&ndash;" if r["expense_ratio"] is None else f"{r['expense_ratio'] * 100:.2f}%"
+        if r.get("close") is None:
+            return f"<tr><td>{name}</td><td colspan='8' class='empty'>No prices yet: not trading, or too new for Yahoo Finance</td><td>{fee}</td></tr>"
+        long_run = (f"<td class='{cls(r['y1'])}'>{pct(r['y1'])}</td>" if r.get("y1") is not None else
+                    f"<td class='{cls(r['since'])}'>{pct(r['since'])}<small>since {esc(r['first'])}</small></td>")
+        trend = ("&#9650;" if r["above50"] else "&#9660;") if r["above50"] is not None else "&ndash;"
+        tcls = "" if r["above50"] is None else ("up" if r["above50"] else "dn")
+        rsi = "&ndash;" if r["rsi"] is None else f"{r['rsi']:.0f}"
+        return (f"<tr><td>{name}</td><td>${r['close']:,.2f}</td><td class='{cls(r['d1'])}'>{pct(r['d1'])}</td>"
+                f"<td class='{cls(r['w1'])}'>{pct(r['w1'])}</td><td class='{cls(r['m1'])}'>{pct(r['m1'])}</td>"
+                f"<td class='{cls(r['m3'])}'>{pct(r['m3'])}</td>{long_run}<td>{rsi}</td><td>{pct(r['from_high'], 0)}</td>"
+                f"<td class='{tcls}'>{trend}</td><td>{fee}</td></tr>")
+
+    groups = list(dict.fromkeys(r["group"] for r in rows))
+    head = ("<tr><th>ETF</th><th>Close</th><th>1 day</th><th>1 week</th><th>1 month</th><th>3 months</th><th>1 year</th>"
+            "<th>RSI</th><th>From high</th><th>Trend</th><th>Fee</th></tr>")
+    body = "".join(f"<tr class='grp'><td colspan='11'>{esc(g)}</td></tr>" + "".join(row(r) for r in rows if r["group"] == g)
+                   for g in groups)
+    n = sum(1 for r in rows if r.get("close") is not None)
+    return f"""
+  <h2 id="etfs" style="scroll-margin-top:90px">ETFs: Anthropic, AI and sectors</h2>
+  <p class="sub">{n} of {len(rows)} funds with prices, grouped by theme. Daily stats only: ETFs are not part of the weekly call.
+    "1 year" shows the change since launch (with the start date) for funds younger than a year. Fee = yearly expense ratio.</p>
+  <div class="warn"><b>Leveraged and inverse ETFs</b> (tagged 2&times;, &minus;2&times;, 3&times; daily) reset every day. Over weeks
+    their return can be far from 2&times; or 3&times; the index, and they lose value in choppy markets: SOXL fell 90% in 2022 when
+    its chip index fell 46%. Anthropic holdings in the funds above are pre-IPO stakes, swaps or reported weights that change often.</div>
+  <div class="panel"><table>{head}{body}</table></div>
+  <p class="note">Fund list and holdings notes from your own ETF list (compiled Nov 15, 2026). Prices: Yahoo Finance daily closes.
+    Not financial advice.</p>"""
+
+
 def pct(x, d=1):
     return "&ndash;" if x is None else f"{x * 100:+.{d}f}%"
 
@@ -209,7 +271,7 @@ def build_page(state, bt):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stock Watchlist · Ichnora</title>
+<title>Stock &amp; ETF Watchlist · Ichnora</title>
 <link rel="icon" href="brand/ichnora/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="brand/ichnora/apple-touch-icon.png">
 <style>
@@ -241,7 +303,8 @@ table{{width:100%;border-collapse:collapse;font-size:.78rem;font-variant-numeric
 th{{color:var(--muted);font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;padding:12px 8px;text-align:right;border-bottom:1px solid var(--border);white-space:nowrap}}
 td{{padding:9px 8px;border-bottom:1px solid rgba(255,255,255,.03);color:var(--text2);text-align:right;white-space:nowrap}}
 th:first-child,td:first-child{{text-align:left}} td b{{color:var(--text)}} td small{{display:block;color:var(--muted);font-size:.64rem}}
-tr.bm td{{background:rgba(79,172,254,.04)}} tr:last-child td{{border-bottom:none}}
+tr.bm td{{background:rgba(79,172,254,.04)}} tr.grp td{{color:var(--blue);font-size:.64rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding-top:18px}}
+td small.holds{{white-space:normal;max-width:380px;color:var(--text2);opacity:.7}} tr:last-child td{{border-bottom:none}}
 .up{{color:var(--green)}} .dn{{color:var(--red)}} .empty{{color:var(--muted);text-align:left}}
 .note{{font-size:.76rem;color:var(--muted);max-width:900px;margin-top:12px}}
 td.l,th.l{{text-align:left}}
@@ -269,10 +332,11 @@ details.news li.rc{{font-size:.72rem;color:var(--text2)}}
   <div class="hdr-right">Prices as of {esc(rows[0]['as_of']) if rows else '&ndash;'} &middot; updated {esc(state['updated'])}</div>
 </header>
 <div class="wrap">
-  <div class="label">&#11088; Stock watchlist</div>
+  <div class="label">&#11088; Stock &amp; ETF watchlist</div>
   <h1>23 stocks traded as crypto perpetuals</h1>
   <p class="sub">Real stock prices for the names you can trade as USDT perpetuals on crypto exchanges, with a weekly top-5 call
-    graded one week later against the whole watchlist, the S&amp;P 500 (SPY) and the Nasdaq-100 (QQQ).</p>
+    graded one week later against the whole watchlist, the S&amp;P 500 (SPY) and the Nasdaq-100 (QQQ).
+    <a href="#etfs" style="color:var(--blue)">Jump to the ETFs &darr;</a></p>
   <div class="warn"><b>Experimental weekly call.</b> {evidence} {live}</div>
   <div class="warn"><b>About leverage.</b> Exchanges offer these perpetuals at 20&times;&ndash;100&times;. At 50&times;, a 2% move against you wipes out
     the position; several names here move more than that in a normal day. Perpetual prices can also drift from the real stock,
@@ -290,6 +354,8 @@ details.news li.rc{{font-size:.72rem;color:var(--text2)}}
   </table></div>
 
   {news_section(state)}
+
+  {etf_section(state)}
 
   <h2>Graded weekly calls</h2>
   <div class="panel"><table>
@@ -309,6 +375,7 @@ def main():
     print("Watchlist: downloading daily prices ...")
     px, vol = download()
     state["stats"] = stats(px, vol)
+    state["etfs"] = etf_rows(px, vol)
     weekly_calls(state, px)
     print("  collecting news, analyst ratings and earnings dates ...")
     state["news"] = news_feed.collect(wl.TICKERS)
@@ -322,7 +389,7 @@ def main():
         bt = None
     PAGE.write_text(build_page(state, bt), encoding="utf-8")
     latest = max(state["calls"]) if state["calls"] else None
-    print(f"  {len(state['stats'])} names, latest call {latest}: "
+    print(f"  {len(state['stats'])} names, {sum(r.get('close') is not None for r in state['etfs'])} ETFs, latest call {latest}: "
           + (", ".join(p["ticker"] for p in state["calls"][latest]["picks"]) if latest else "none"))
 
 
