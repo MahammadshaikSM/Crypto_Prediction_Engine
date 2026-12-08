@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pattern Watch · Ichnora</title>
+<link rel="icon" href="brand/ichnora/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/ichnora/apple-touch-icon.png">
+<style>
+:root{--void:#020510;--glass:rgba(255,255,255,.025);--border:rgba(255,255,255,.06);--blue:#4facfe;--green:#00f5a0;--red:#ff4d6d;
+  --gold:#ffd60a;--lime:#D4FF3A;--cyan:#3DE8FF;--text:#e8eaf6;--text2:#8b9cc8;--muted:#5a6b92;--font:'Inter',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--void);color:var(--text);font-family:var(--font);line-height:1.6}
+.topnav{display:flex;gap:8px;padding:20px 32px 0;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(6,13,31,.95);position:sticky;top:0;z-index:100}
+.topnav a{padding:10px 24px;border-radius:10px 10px 0 0;font-size:.85rem;font-weight:600;color:#8b9cc8;text-decoration:none}
+.topnav a.on{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-bottom:1px solid #060d1f;color:#e8eaf6}
+.header{border-bottom:1px solid var(--border);padding:18px 40px;display:flex;align-items:center;gap:16px}
+.logo-mark{width:36px;height:36px;border-radius:11px}
+.logo-name{font-size:1.05rem;font-weight:800;background:linear-gradient(135deg,var(--lime),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.logo-sub{font-size:.6rem;color:var(--muted);text-transform:uppercase}
+.hdr-right{margin-left:auto;font-size:.72rem;color:var(--muted)}
+.horizon-tabs{display:flex;gap:8px;padding:18px 32px 0;max-width:1400px;margin:0 auto;flex-wrap:wrap}
+.htab{padding:10px 20px;border-radius:999px;font-size:.85rem;font-weight:700;text-decoration:none;color:#8b9cc8;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+.htab.active{color:#020510;background:linear-gradient(135deg,var(--lime),var(--cyan));border-color:transparent}
+.wrap{max-width:1320px;margin:0 auto;padding:36px 32px 80px}
+.label{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);margin-bottom:10px}
+h1{font-size:2rem;font-weight:900;letter-spacing:-.04em;line-height:1.15} h2{font-size:1.35rem;font-weight:800;margin:40px 0 4px}
+.sub{font-size:.86rem;color:var(--text2);max-width:820px;margin:8px 0 18px}
+.panel{background:var(--glass);border:1px solid var(--border);border-radius:18px;padding:6px 16px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.78rem;font-variant-numeric:tabular-nums}
+th{color:var(--muted);font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;padding:12px 8px;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid rgba(255,255,255,.03);color:var(--text2);white-space:nowrap}
+td b{color:var(--text)} td small{display:block;color:var(--muted);font-size:.66rem;white-space:normal;max-width:330px}
+tr:last-child td{border-bottom:none}
+.pill{font-size:.66rem;font-weight:700;padding:3px 9px;border-radius:20px;border:1px solid;white-space:nowrap;display:inline-block}
+.p-r{background:rgba(255,77,109,.1);color:var(--red);border-color:rgba(255,77,109,.25)} .p-g{background:rgba(0,245,160,.1);color:var(--green);border-color:rgba(0,245,160,.25)}
+.p-o{background:rgba(255,214,10,.08);color:var(--gold);border-color:rgba(255,214,10,.22)} .p-n{background:rgba(255,255,255,.05);color:var(--text2);border-color:var(--border)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--glass);border:1px solid var(--border);border-radius:16px;padding:14px 16px}
+.card .top{display:flex;align-items:center;gap:10px;margin-bottom:8px} .card img{width:30px;height:30px;border-radius:50%;background:#fff1}
+.card b{display:block} .card small{color:var(--muted);font-size:.68rem} .card .px{margin-left:auto;font-weight:700;font-size:.85rem}
+.pat{font-size:.8rem;font-weight:700;margin-bottom:6px} .also{font-size:.68rem;color:var(--muted);margin:-4px 0 6px}
+.row{display:flex;justify-content:space-between;font-size:.72rem;color:var(--text2)}
+.card .pill{margin-top:10px}
+.up{color:var(--green)} .dn{color:var(--red)} .empty{color:var(--muted)}
+.note{font-size:.76rem;color:var(--muted);max-width:900px;margin-top:12px}
+@media(max-width:700px){.wrap{padding:28px 16px 60px}.header{padding:16px}.topnav,.horizon-tabs{padding-left:16px;padding-right:16px}h1{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<div class="topnav"><a class="on" href="prediction_dashboard.html">&#128640; Crypto</a><a href="stock_dashboard.html">&#128200; Stocks</a><a href="watchlist.html">&#11088; Watchlist</a></div>
+<header class="header">
+  <img class="logo-mark" src="brand/ichnora/icon.svg" alt="" width="36" height="36">
+  <div><div class="logo-name">ichnora</div><div class="logo-sub">Every call leaves a footprint</div></div>
+  <div class="hdr-right">Scanned 2026-12-08 &middot; updated Dec 08, 2026 11:33 UTC</div>
+</header>
+<nav class="horizon-tabs" aria-label="Dashboards">
+  <a href="prediction_dashboard.html" class="htab">&#128197; 7-Day Prediction</a>
+  <a href="prediction_dashboard_3d.html" class="htab">&#9889; 3-Day Prediction</a>
+  <a href="rebound_dashboard.html" class="htab">&#129517; Rebound Radar</a>
+  <a href="pattern_watch.html" class="htab active">&#128269; Pattern Watch</a>
+</nav>
+<div class="wrap">
+  <div class="label">&#128269; Pattern Watch</div>
+  <h1>Setups history says to watch</h1>
+  <p class="sub">Every day, every top-200 coin is checked against written-down patterns. Each pattern shows what happened the past times
+    it appeared, and every new alert is graded 7, 30 and 90 days later. A pattern is a reason to look closer, not a trade signal.</p>
+
+  <h2>The patterns and their record</h2>
+  <p class="sub">Backtest on 3 years of CoinMarketCap data (2023-10-03 to 2026-09-30); one coin counts once a month per pattern.</p>
+  <div class="panel"><table>
+    <tr><th>Pattern</th><th>Past cases</th><th>30 days: median</th><th>Rose</th><th>Fell 30%+</th><th>90 days: median</th><th>Verdict</th></tr>
+    <tr><td><b>Parabolic and holding up in a crash</b><small>Up 100%+ in 30 days, and up 10%+ this week while Bitcoin fell 15%+</small></td><td>3</td><td>-21%</td><td>0%</td><td>33%</td><td>-39%</td><td><span class='pill p-n'>Watch only: too few past cases</span></td></tr><tr><td><b>Holding up in a crash</b><small>Up 10%+ in 7 days while Bitcoin fell 15%+</small></td><td>13</td><td>-10%</td><td>46%</td><td>15%</td><td>-3%</td><td><span class='pill p-o'>Mixed record</span></td></tr><tr><td><b>Blow-off top breaking</b><small>Rose 4x+ from its 90-day low, then fell 25%+ from the peak within 7 days</small></td><td>45</td><td>-17%</td><td>40%</td><td>35%</td><td>-22%</td><td><span class='pill p-r'>Usually falls</span></td></tr><tr><td><b>Parabolic run</b><small>Up 100%+ in 30 days</small></td><td>410</td><td>-7%</td><td>44%</td><td>21%</td><td>-18%</td><td><span class='pill p-r'>Usually falls</span></td></tr>
+  </table></div>
+  <p class="note">Fewer than 10 past cases = "watch only". The blow-off rule was written after looking at DEXE (July 2026: +1,300%, then &minus;95%),
+    so DEXE is one of its cases rather than independent proof. The history holds coins still in today's top 200, so real falls were likely worse.</p>
+
+  <h2>Today's matches</h2>
+  <div class="cards"><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>PIEVERSE</b><small>Pieverse</small></div><span class='px'>$4.05</span></div><div class='pat'>Parabolic and holding up in a crash</div><div class='also'>Also: Holding up in a crash, Parabolic run</div><div class='row'><span>7 days</span><b>+13%</b></div><div class='row'><span>30 days</span><b>+188%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-n'>Watch only: too few past cases</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/4030.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>ALGO</b><small>Algorand</small></div><span class='px'>$0.111</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+40%</b></div><div class='row'><span>30 days</span><b>+16%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>STRK</b><small>Starknet</small></div><span class='px'>$0.05341</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+80%</b></div><div class='row'><span>30 days</span><b>+33%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>O</b><small>o1.exchange</small></div><span class='px'>$0.8596</span></div><div class='pat'>Parabolic and holding up in a crash</div><div class='also'>Also: Holding up in a crash, Parabolic run</div><div class='row'><span>7 days</span><b>+44%</b></div><div class='row'><span>30 days</span><b>+110%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-n'>Watch only: too few past cases</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>ZETA</b><small>ZetaChain</small></div><span class='px'>$0.04243</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+49%</b></div><div class='row'><span>30 days</span><b>+18%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/4948.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>CKB</b><small>Nervos Network</small></div><span class='px'>$0.001601</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+94%</b></div><div class='row'><span>30 days</span><b>+55%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/33280.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>CHEEMS</b><small>Cheems (cheems.pet)</small></div><span class='px'>$3.44e-07</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+18%</b></div><div class='row'><span>30 days</span><b>-8%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>FIGHT</b><small>FIGHT</small></div><span class='px'>$0.02347</span></div><div class='pat'>Parabolic run</div><div class='row'><span>7 days</span><b>+8%</b></div><div class='row'><span>30 days</span><b>+529%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-r'>Usually falls</span></div><div class='card'><div class='top'><img src='https://s2.coinmarketcap.com/static/img/coins/64x64/34958.png' alt='' loading='lazy' referrerpolicy='no-referrer'><div><b>TAG</b><small>Tagger</small></div><span class='px'>$0.0006317</span></div><div class='pat'>Holding up in a crash</div><div class='row'><span>7 days</span><b>+11%</b></div><div class='row'><span>30 days</span><b>-5%</b></div><div class='row'><span>Bitcoin 7 days</span><b>-20%</b></div><span class='pill p-o'>Mixed record</span></div></div>
+
+  <h2>Open alerts</h2>
+  <div class="panel"><table>
+    <tr><th>Coin</th><th>Alert</th><th>Pattern</th><th>Price then</th><th>Since alert</th><th>After 7 days</th><th>After 30 days</th></tr>
+    <tr><td colspan='7' class='empty'>No open alerts yet.</td></tr>
+  </table></div>
+
+  <h2>Graded alerts</h2>
+  <div class="panel"><table>
+    <tr><th>Coin</th><th>Alert</th><th>Pattern</th><th>Price then</th><th>After 30 days</th><th>Market, same days</th><th>After 90 days</th></tr>
+    <tr><td colspan='7' class='empty'>Alerts are graded 30 and 90 days after they fire.</td></tr>
+  </table></div>
+  <p class="note">Prices are CoinMarketCap daily closes. Market = equal-weight average of the ~200 coins over the same days. Not financial advice.</p>
+</div>
+</body>
+</html>

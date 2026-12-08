@@ -158,12 +158,13 @@ body{background:var(--void);color:var(--text);font-family:var(--font);line-heigh
     <div class="logo-name">ichnora</div>
     <div class="logo-sub">Every call leaves a footprint</div>
   </div>
-  <div class="hdr-right">Last updated: Dec 08, 2026 at 00:38</div>
+  <div class="hdr-right">Last updated: Dec 08, 2026 at 11:31</div>
 </header>
 <nav class="horizon-tabs" aria-label="Prediction horizon">
   <a href="prediction_dashboard.html" class="htab ">&#128197; 7-Day Prediction</a>
   <a href="prediction_dashboard_3d.html" class="htab active">&#9889; 3-Day Prediction</a>
   <a href="rebound_dashboard.html" class="htab">&#129517; Rebound Radar</a>
+  <a href="pattern_watch.html" class="htab">&#128269; Pattern Watch</a>
 </nav>
 <div class="wrap">
   <div class="light light-caution">
@@ -403,6 +404,20 @@ function rsiTag(rsi) {
       '</div>'
     );
   });
+
+  // CoinMarketCap's own RSI-14 next to Ichnora's, for display only (site/cmc_rsi.json, built daily)
+  fetch('site/cmc_rsi.json', {cache: 'no-cache'}).then(function(r) { return r.ok ? r.json() : null; }).then(function(d) {
+    if (!d || !d.values) return;
+    grid.querySelectorAll('.pick-card').forEach(function(card) {
+      const img = card.querySelector('.pick-img');
+      const m = img && (img.getAttribute('src') || '').match(/64x64\/(\d+)\.png/);
+      const v = m && d.values[m[1]];
+      if (!v || v.rsi14 == null) return;
+      const rows = card.querySelectorAll('.pick-stat');
+      rows[rows.length - 1].insertAdjacentHTML('afterend',
+        '<div class="pick-stat" title="CoinMarketCap RSI-14, display only"><span>CMC RSI</span><span class="pick-stat-val">' + v.rsi14.toFixed(0) + '</span></div>');
+    });
+  }).catch(function() {});
 })();
 
 // ── Chart ────────────────────────────────────────────────────────────────────

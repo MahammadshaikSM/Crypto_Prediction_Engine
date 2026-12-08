@@ -1,0 +1,745 @@
+{
+ "api_version": "1.0",
+ "generated_at": "2026-12-08T11:33:53Z",
+ "source": "CoinMarketCap",
+ "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
+ "docs": "api.html",
+ "scanned": "2026-12-08",
+ "note": "A pattern is a warning to look closer, not a trade signal. Each alert is graded 7, 30 and 90 days later.",
+ "patterns": [
+  {
+   "key": "parabolic_crash_hold",
+   "name": "Parabolic and holding up in a crash",
+   "rule": "Up 100%+ in 30 days, and up 10%+ this week while Bitcoin fell 15%+",
+   "verdict": "Watch only: too few past cases",
+   "backtest": {
+    "rule": "Up 100%+ in 30 days, and up 10%+ this week while Bitcoin fell 15%+",
+    "name": "Parabolic and holding up in a crash",
+    "cases": 3,
+    "horizons": {
+     "7": {
+      "n": 3,
+      "median": -0.17050100038559457,
+      "rose": 0.0,
+      "fell30": 0.3333333333333333,
+      "beat_market": 0.0
+     },
+     "30": {
+      "n": 3,
+      "median": -0.2127426267441621,
+      "rose": 0.0,
+      "fell30": 0.3333333333333333,
+      "beat_market": 0.0
+     },
+     "90": {
+      "n": 3,
+      "median": -0.3909812045581711,
+      "rose": 0.0,
+      "fell30": 0.6666666666666666,
+      "beat_market": 0.0
+     }
+    },
+    "examples": [
+     {
+      "date": "2026-06-06",
+      "symbol": "WLD",
+      "r30": -21
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "H",
+      "r30": -88
+     },
+     {
+      "date": "2026-06-07",
+      "symbol": "币安人生",
+      "r30": -11
+     }
+    ]
+   }
+  },
+  {
+   "key": "crash_hold",
+   "name": "Holding up in a crash",
+   "rule": "Up 10%+ in 7 days while Bitcoin fell 15%+",
+   "verdict": "Mixed record",
+   "backtest": {
+    "rule": "Up 10%+ in 7 days while Bitcoin fell 15%+",
+    "name": "Holding up in a crash",
+    "cases": 13,
+    "horizons": {
+     "7": {
+      "n": 13,
+      "median": -0.0930174272774944,
+      "rose": 0.38461538461538464,
+      "fell30": 0.07692307692307693,
+      "beat_market": 0.3076923076923077
+     },
+     "30": {
+      "n": 13,
+      "median": -0.10063629981907962,
+      "rose": 0.46153846153846156,
+      "fell30": 0.15384615384615385,
+      "beat_market": 0.46153846153846156
+     },
+     "90": {
+      "n": 13,
+      "median": -0.03290807792319572,
+      "rose": 0.46153846153846156,
+      "fell30": 0.15384615384615385,
+      "beat_market": 0.23076923076923078
+     }
+    },
+    "examples": [
+     {
+      "date": "2026-02-04",
+      "symbol": "KITE",
+      "r30": 93
+     },
+     {
+      "date": "2026-02-04",
+      "symbol": "STABLE",
+      "r30": 3
+     },
+     {
+      "date": "2026-02-04",
+      "symbol": "AWE",
+      "r30": -16
+     },
+     {
+      "date": "2026-02-06",
+      "symbol": "DCR",
+      "r30": 41
+     },
+     {
+      "date": "2026-02-07",
+      "symbol": "M",
+      "r30": -10
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "WLD",
+      "r30": -21
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "FORM",
+      "r30": -11
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "VVV",
+      "r30": -32
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "H",
+      "r30": -88
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "币安人生",
+      "r30": 7
+     },
+     {
+      "date": "2026-06-06",
+      "symbol": "LIT",
+      "r30": 64
+     },
+     {
+      "date": "2026-06-07",
+      "symbol": "DEXE",
+      "r30": 39
+     }
+    ]
+   }
+  },
+  {
+   "key": "blowoff",
+   "name": "Blow-off top breaking",
+   "rule": "Rose 4x+ from its 90-day low, then fell 25%+ from the peak within 7 days",
+   "verdict": "Usually falls",
+   "backtest": {
+    "rule": "Rose 4x+ from its 90-day low, then fell 25%+ from the peak within 7 days",
+    "name": "Blow-off top breaking",
+    "cases": 45,
+    "horizons": {
+     "7": {
+      "n": 45,
+      "median": 0.06952311677627954,
+      "rose": 0.6444444444444445,
+      "fell30": 0.08888888888888889,
+      "beat_market": 0.6222222222222222
+     },
+     "30": {
+      "n": 43,
+      "median": -0.16637374263658722,
+      "rose": 0.3953488372093023,
+      "fell30": 0.3488372093023256,
+      "beat_market": 0.4186046511627907
+     },
+     "90": {
+      "n": 42,
+      "median": -0.22280479052622976,
+      "rose": 0.35714285714285715,
+      "fell30": 0.38095238095238093,
+      "beat_market": 0.5
+     }
+    },
+    "examples": [
+     {
+      "date": "2025-10-17",
+      "symbol": "ZEC",
+      "r30": 229
+     },
+     {
+      "date": "2025-11-09",
+      "symbol": "DASH",
+      "r30": -39
+     },
+     {
+      "date": "2025-11-17",
+      "symbol": "SOON",
+      "r30": -83
+     },
+     {
+      "date": "2025-11-23",
+      "symbol": "ZEC",
+      "r30": -17
+     },
+     {
+      "date": "2026-02-19",
+      "symbol": "H",
+      "r30": -41
+     },
+     {
+      "date": "2026-03-10",
+      "symbol": "VVV",
+      "r30": 32
+     },
+     {
+      "date": "2026-04-23",
+      "symbol": "币安人生",
+      "r30": 25
+     },
+     {
+      "date": "2026-05-15",
+      "symbol": "B",
+      "r30": -53
+     },
+     {
+      "date": "2026-06-09",
+      "symbol": "H",
+      "r30": -33
+     },
+     {
+      "date": "2026-07-17",
+      "symbol": "DEXE",
+      "r30": -95
+     },
+     {
+      "date": "2026-09-02",
+      "symbol": "PROM",
+      "r30": null
+     },
+     {
+      "date": "2026-09-15",
+      "symbol": "USELESS",
+      "r30": null
+     }
+    ]
+   }
+  },
+  {
+   "key": "parabolic",
+   "name": "Parabolic run",
+   "rule": "Up 100%+ in 30 days",
+   "verdict": "Usually falls",
+   "backtest": {
+    "rule": "Up 100%+ in 30 days",
+    "name": "Parabolic run",
+    "cases": 410,
+    "horizons": {
+     "7": {
+      "n": 404,
+      "median": -0.004753771617788893,
+      "rose": 0.4876237623762376,
+      "fell30": 0.04950495049504951,
+      "beat_market": 0.4306930693069307
+     },
+     "30": {
+      "n": 388,
+      "median": -0.07422988590431717,
+      "rose": 0.43556701030927836,
+      "fell30": 0.211340206185567,
+      "beat_market": 0.32989690721649484
+     },
+     "90": {
+      "n": 376,
+      "median": -0.18136668927135868,
+      "rose": 0.3803191489361702,
+      "fell30": 0.43882978723404253,
+      "beat_market": 0.300531914893617
+     }
+    },
+    "examples": [
+     {
+      "date": "2026-09-15",
+      "symbol": "EDGE",
+      "r30": null
+     },
+     {
+      "date": "2026-09-15",
+      "symbol": "PONS",
+      "r30": null
+     },
+     {
+      "date": "2026-09-15",
+      "symbol": "UNI",
+      "r30": null
+     },
+     {
+      "date": "2026-09-19",
+      "symbol": "NEAR",
+      "r30": null
+     },
+     {
+      "date": "2026-09-20",
+      "symbol": "AR",
+      "r30": null
+     },
+     {
+      "date": "2026-09-22",
+      "symbol": "AIOZ",
+      "r30": null
+     },
+     {
+      "date": "2026-09-25",
+      "symbol": "PEAQ",
+      "r30": null
+     },
+     {
+      "date": "2026-09-27",
+      "symbol": "QNT",
+      "r30": null
+     },
+     {
+      "date": "2026-09-27",
+      "symbol": "MARSCOIN",
+      "r30": null
+     },
+     {
+      "date": "2026-09-28",
+      "symbol": "GRT",
+      "r30": null
+     },
+     {
+      "date": "2026-09-30",
+      "symbol": "GRASS",
+      "r30": null
+     },
+     {
+      "date": "2026-09-30",
+      "symbol": "SOON",
+      "r30": null
+     }
+    ]
+   }
+  }
+ ],
+ "today": [
+  {
+   "pattern": "parabolic_crash_hold",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 4030,
+   "id": "algorand",
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4030.png",
+   "date": "2026-12-08",
+   "price": 0.110952,
+   "r7": 0.4014045369575101,
+   "r30": 0.1649237747259671,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.02559665440911385
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 22691,
+   "id": "starknet-token",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
+   "date": "2026-12-08",
+   "price": 0.0534071,
+   "r7": 0.8013970776723918,
+   "r30": 0.32811194445549674,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.020398036965122657
+  },
+  {
+   "pattern": "parabolic_crash_hold",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 21259,
+   "id": "zetachain",
+   "symbol": "ZETA",
+   "name": "ZetaChain",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
+   "date": "2026-12-08",
+   "price": 0.0424296,
+   "r7": 0.49126426520362276,
+   "r30": 0.18081074010786846,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.6559029545411694
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 4948,
+   "id": "nervos-network",
+   "symbol": "CKB",
+   "name": "Nervos Network",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4948.png",
+   "date": "2026-12-08",
+   "price": 0.00160051,
+   "r7": 0.938994442916627,
+   "r30": 0.553199541952138,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.07760651292400544
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 33280,
+   "id": "cheems-pet",
+   "symbol": "CHEEMS",
+   "name": "Cheems (cheems.pet)",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33280.png",
+   "date": "2026-12-08",
+   "price": 3.44018e-07,
+   "r7": 0.18493285157770356,
+   "r30": -0.08239844229281701,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.1291589393578243
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38963,
+   "id": "fight-id",
+   "symbol": "FIGHT",
+   "name": "FIGHT",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
+   "date": "2026-12-08",
+   "price": 0.0234734,
+   "r7": 0.08380120415173775,
+   "r30": 5.290826157684711,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.028304378573193567
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 34958,
+   "id": "tagger",
+   "symbol": "TAG",
+   "name": "Tagger",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/34958.png",
+   "date": "2026-12-08",
+   "price": 0.000631681,
+   "r7": 0.10650205559477377,
+   "r30": -0.05316211695156092,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.001355114369436472
+  }
+ ],
+ "open": [
+  {
+   "pattern": "parabolic_crash_hold",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38849,
+   "id": "pieverse",
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+   "date": "2026-12-08",
+   "price": 4.04994,
+   "r7": 0.132530390015688,
+   "r30": 1.8771747856295424,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.04976123103058305
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 4030,
+   "id": "algorand",
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4030.png",
+   "date": "2026-12-08",
+   "price": 0.110952,
+   "r7": 0.4014045369575101,
+   "r30": 0.1649237747259671,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.02559665440911385
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 22691,
+   "id": "starknet-token",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
+   "date": "2026-12-08",
+   "price": 0.0534071,
+   "r7": 0.8013970776723918,
+   "r30": 0.32811194445549674,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.020398036965122657
+  },
+  {
+   "pattern": "parabolic_crash_hold",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 40092,
+   "id": "o1-exchange",
+   "symbol": "O",
+   "name": "o1.exchange",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
+   "date": "2026-12-08",
+   "price": 0.859555,
+   "r7": 0.4425742806890347,
+   "r30": 1.1035198359383984,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.003834542292232568
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 21259,
+   "id": "zetachain",
+   "symbol": "ZETA",
+   "name": "ZetaChain",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
+   "date": "2026-12-08",
+   "price": 0.0424296,
+   "r7": 0.49126426520362276,
+   "r30": 0.18081074010786846,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.6559029545411694
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 4948,
+   "id": "nervos-network",
+   "symbol": "CKB",
+   "name": "Nervos Network",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4948.png",
+   "date": "2026-12-08",
+   "price": 0.00160051,
+   "r7": 0.938994442916627,
+   "r30": 0.553199541952138,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.07760651292400544
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 33280,
+   "id": "cheems-pet",
+   "symbol": "CHEEMS",
+   "name": "Cheems (cheems.pet)",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33280.png",
+   "date": "2026-12-08",
+   "price": 3.44018e-07,
+   "r7": 0.18493285157770356,
+   "r30": -0.08239844229281701,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.1291589393578243
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38963,
+   "id": "fight-id",
+   "symbol": "FIGHT",
+   "name": "FIGHT",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
+   "date": "2026-12-08",
+   "price": 0.0234734,
+   "r7": 0.08380120415173775,
+   "r30": 5.290826157684711,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": 0.028304378573193567
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 34958,
+   "id": "tagger",
+   "symbol": "TAG",
+   "name": "Tagger",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/34958.png",
+   "date": "2026-12-08",
+   "price": 0.000631681,
+   "r7": 0.10650205559477377,
+   "r30": -0.05316211695156092,
+   "btc7": -0.2038947297705822,
+   "sent": true,
+   "now": -0.001355114369436472
+  }
+ ],
+ "graded": []
+}
