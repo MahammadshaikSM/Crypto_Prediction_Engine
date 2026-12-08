@@ -138,7 +138,10 @@ const chg = (v) => v == null ? '<span>–</span>' : `<span class="${v > 0 ? "up"
 const money = (p) => p == null ? "–" : p >= 1000 ? "$" + p.toLocaleString("en-US", { maximumFractionDigits: 0 }) : p >= 1 ? "$" + p.toFixed(2) : "$" + Number(p.toPrecision(4));
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
 const VERDICT = { comeback: ["Comeback candidate", "g"], watch: ["Watching", "o"], unlikely: ["Unlikely to recover", "r"] };
-let DATA = null, BY = {}, sel = [];
+let DATA = null, BY = {}, sel = [], CMC = {};
+fetch("site/cmc_rsi.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((d) => {
+  if (d && d.values) { CMC = d.values; if (DATA) render(); }
+}).catch(() => {});
 
 function bracket(closes, tp, sl, win, look) {
   const c = closes.filter((x) => x != null && x > 0), n = c.length, start = Math.max(0, n - 1 - look);
@@ -171,10 +174,27 @@ function spark(closes) {
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="${col}" stroke-width="2" points="${pts}"/></svg>`;
 }
 
+function rsi14(closes) {
+  // Ichnora's RSI: simple average of the last 14 daily gains and losses (same as the model)
+  const c = closes.filter((x) => x != null && x > 0).slice(-15);
+  if (c.length < 15) return null;
+  let g = 0, l = 0;
+  for (let i = 1; i < c.length; i++) { const d = c[i] - c[i - 1]; if (d > 0) g += d; else l -= d; }
+  return l === 0 ? 100 : 100 - 100 / (1 + g / l);
+}
+
+function rsiLine(c) {
+  const own = rsi14(c.closes), cmc = CMC[String(c.cmc_id)];
+  if (own == null && !cmc) return null;
+  const tag = (v) => v == null ? "–" : `<b>${v.toFixed(0)}</b>${v >= 70 ? " (hot)" : v <= 30 ? " (oversold)" : ""}`;
+  return `RSI-14: ${tag(own)} Ichnora` + (cmc && cmc.rsi14 != null ? ` · ${tag(cmc.rsi14)} CoinMarketCap` : "");
+}
+
 function signals(c) {
   const out = [];
   if (c.score7 != null) out.push(`7-day model: <b>${Number(c.score7).toFixed(0)}%</b> chance of a top-10 finish this week · rank <b>${c.rank7}</b> of ${c.ranked}`);
   else out.push("7-day model: not scored today");
+  const rl = rsiLine(c); if (rl) out.push(rl);
   const b = [];
   if (c.in7) b.push('<span class="badge g">In today\'s 7-day call</span>');
   if (c.in3) b.push('<span class="badge o">In 3-day call (experimental)</span>');

@@ -11,7 +11,7 @@ Writes
 Everything is a plain file served by the website, so any HTTP client can read it.
 Runs in the daily GitHub Action after build_posts.py and rebound_tracker.py.
 """
-import json, os, sys
+import json, os, re, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -50,11 +50,14 @@ def summary(s):
 
 
 def picks(entry, h):
+    cmc_rsi = (load("site/cmc_rsi.json", {}) or {}).get("values", {})
     out = []
     for c in entry.get("predicted_coins", []):
+        m = re.search(r"/64x64/(\d+)\.png", c.get("image") or "")
         out.append(dict(rank=c["rank"], symbol=c["symbol"].upper(), name=c["name"], cmc_slug=c["id"],
                         price_at_call=c.get("price_at_prediction"), score=c.get("score"),
-                        rsi=c.get("rsi"), change_24h_pct=c.get("mom24h"), change_7d_pct=c.get("mom7d")))
+                        rsi=c.get("rsi"), rsi_cmc=(cmc_rsi.get(m.group(1)) if m else None),
+                        change_24h_pct=c.get("mom24h"), change_7d_pct=c.get("mom7d")))
     return out
 
 
@@ -86,7 +89,9 @@ def call_block(data, h):
                 else "5-signal formula with weights tuned on 3 years of CMC data",
                 how_to_read=("Buy-and-hold idea for the window: the 10 coins the model rates most likely to be among the "
                              "top-10 gainers of ~200 coins by the end date. Hold all 10 in equal size; returns come from a few "
-                             "big winners. score = model rating (7-day: chance in % of finishing top-10, 3-day: 0-100 index)."),
+                             "big winners. score = model rating (7-day: chance in % of finishing top-10, 3-day: 0-100 index). "
+                             "rsi = Ichnora's 14-day RSI from daily closes, the one the model uses; rsi_cmc = CoinMarketCap's "
+                             "own RSI over 7, 14 and 21 periods, for reference only."),
                 picks=picks(e, h))
 
 

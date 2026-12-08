@@ -1008,6 +1008,20 @@ function rsiTag(rsi) {
       '</div>'
     );
   });
+
+  // CoinMarketCap's own RSI-14 next to Ichnora's, for display only (site/cmc_rsi.json, built daily)
+  fetch('site/cmc_rsi.json', {cache: 'no-cache'}).then(function(r) { return r.ok ? r.json() : null; }).then(function(d) {
+    if (!d || !d.values) return;
+    grid.querySelectorAll('.pick-card').forEach(function(card) {
+      const img = card.querySelector('.pick-img');
+      const m = img && (img.getAttribute('src') || '').match(/64x64\\/(\\d+)\\.png/);
+      const v = m && d.values[m[1]];
+      if (!v || v.rsi14 == null) return;
+      const rows = card.querySelectorAll('.pick-stat');
+      rows[rows.length - 1].insertAdjacentHTML('afterend',
+        '<div class="pick-stat" title="CoinMarketCap RSI-14, display only"><span>CMC RSI</span><span class="pick-stat-val">' + v.rsi14.toFixed(0) + '</span></div>');
+    });
+  }).catch(function() {});
 })();
 
 // ── Chart ────────────────────────────────────────────────────────────────────
