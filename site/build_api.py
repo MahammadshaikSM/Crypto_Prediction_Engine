@@ -134,8 +134,8 @@ def openapi():
                                         "Every top-200 coin down 25%+ in 30 days with its comeback verdict, tracked coins and the graded scorecard."),
             "/api/v1/patterns.json": get("Pattern Watch",
                                          "Coins matching written-down patterns today (parabolic runs, blow-off tops, holding up in a crash), each pattern's backtest, and every alert's grade."),
-            "/api/v1/watchlist.json": get("Stock watchlist",
-                                          "23 US stocks also traded as crypto perpetuals: daily stats, the experimental weekly top-5 call and its graded record."),
+            "/api/v1/watchlist.json": get("Stock & ETF watchlist",
+                                          "23 US stocks also traded as crypto perpetuals: daily stats, the experimental weekly top-5 call and its graded record; plus daily stats for 52 Anthropic, AI and sector ETFs."),
             "/api/v1/calls.json": get("Recent calls", "Recent 7-day and 3-day calls with entry prices, latest prices, grades and basket return vs Bitcoin."),
         },
     }
@@ -172,7 +172,7 @@ def llms_txt(today):
 - [coins.json]({url('site/coins.json')}): every top-200 coin with 92 daily closes, today's 7-day model score and rank, call
   membership and Rebound Radar verdict (the Coin Checker page: {url('coins.html')})
 - [patterns.json]({url('api/v1/patterns.json')}): Pattern Watch alerts with each pattern's backtested record (warnings, not signals)
-- [watchlist.json]({url('api/v1/watchlist.json')}): 23 stocks also traded as crypto perpetuals, with an experimental weekly call
+- [watchlist.json]({url('api/v1/watchlist.json')}): 23 stocks also traded as crypto perpetuals, with an experimental weekly call, plus daily stats for Anthropic, AI and sector ETFs
 - [openapi.json]({url('api/openapi.json')}): OpenAPI 3.1 description
 
 ## Pages for people
@@ -230,7 +230,8 @@ def main():
         dump(V1 / "watchlist.json", dict(meta, status="experimental: the weekly rule showed no proven edge in testing",
                                          stats=wl.get("stats"), this_week=latest, record=wl.get("record"),
                                          news=wl.get("news"), news_note="tone = rough keyword count on headlines; not used by the weekly call",
-                                         graded=[c for c in wl.get("calls", {}).values() if c.get("graded")]))
+                                         graded=[c for c in wl.get("calls", {}).values() if c.get("graded")],
+                                         etfs=wl.get("etfs"), etf_note="ETFs: daily stats only, never part of the weekly call; leverage < 0 = inverse fund"))
     dump(API / "openapi.json", openapi())
     (ROOT / "llms.txt").write_text(llms_txt(today), encoding="utf-8")
     print(f"api: today.json ({day}), track-record.json, rebound.json, calls.json, openapi.json, llms.txt")

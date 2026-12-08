@@ -26,7 +26,8 @@ Research data from a public experiment, not financial advice. Crypto is volatile
 - [calls.json](api/v1/calls.json): recent calls with grades
 - [coins.json](site/coins.json): every top-200 coin with 92 daily closes, today's 7-day model score and rank, call
   membership and Rebound Radar verdict (the Coin Checker page: coins.html)
-- [watchlist.json](api/v1/watchlist.json): 23 stocks also traded as crypto perpetuals, with an experimental weekly call
+- [patterns.json](api/v1/patterns.json): Pattern Watch alerts with each pattern's backtested record (warnings, not signals)
+- [watchlist.json](api/v1/watchlist.json): 23 stocks also traded as crypto perpetuals, with an experimental weekly call, plus daily stats for Anthropic, AI and sector ETFs
 - [openapi.json](api/openapi.json): OpenAPI 3.1 description
 
 ## Pages for people
