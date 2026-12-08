@@ -132,6 +132,8 @@ def openapi():
                                              "Average return per call after 0.3% costs, win rates, Bitcoin over the same days, split by market light, plus the held-out backtest."),
             "/api/v1/rebound.json": get("Rebound Radar",
                                         "Every top-200 coin down 25%+ in 30 days with its comeback verdict, tracked coins and the graded scorecard."),
+            "/api/v1/patterns.json": get("Pattern Watch",
+                                         "Coins matching written-down patterns today (parabolic runs, blow-off tops, holding up in a crash), each pattern's backtest, and every alert's grade."),
             "/api/v1/watchlist.json": get("Stock watchlist",
                                           "23 US stocks also traded as crypto perpetuals: daily stats, the experimental weekly top-5 call and its graded record."),
             "/api/v1/calls.json": get("Recent calls", "Recent 7-day and 3-day calls with entry prices, latest prices, grades and basket return vs Bitcoin."),
@@ -169,6 +171,7 @@ def llms_txt(today):
 - [calls.json]({url('api/v1/calls.json')}): recent calls with grades
 - [coins.json]({url('site/coins.json')}): every top-200 coin with 92 daily closes, today's 7-day model score and rank, call
   membership and Rebound Radar verdict (the Coin Checker page: {url('coins.html')})
+- [patterns.json]({url('api/v1/patterns.json')}): Pattern Watch alerts with each pattern's backtested record (warnings, not signals)
 - [watchlist.json]({url('api/v1/watchlist.json')}): 23 stocks also traded as crypto perpetuals, with an experimental weekly call
 - [openapi.json]({url('api/openapi.json')}): OpenAPI 3.1 description
 
@@ -210,6 +213,17 @@ def main():
     dump(V1 / "track-record.json", record)
     dump(V1 / "rebound.json", dict(meta, **(rebound_block(rb, full=True) or {})))
     dump(V1 / "calls.json", dict(meta, calls=calls.get("calls", calls if isinstance(calls, list) else [])))
+    pw = load("pattern_data.json")
+    if pw:
+        bt = (load("backtest/pattern_results.json", {}) or {}).get("patterns", {})
+        import patterns as pt
+        dump(V1 / "patterns.json", dict(meta, scanned=pw.get("day"),
+             note="A pattern is a warning to look closer, not a trade signal. Each alert is graded 7, 30 and 90 days later.",
+             patterns=[dict(key=p["key"], name=p["name"], rule=p["rule"], verdict=pt.verdict(bt.get(p["key"])),
+                            backtest=bt.get(p["key"])) for p in pt.PATTERNS],
+             today=[a for a in pw.get("alerts", []) if a["date"] == pw.get("day")],
+             open=[a for a in pw.get("alerts", []) if a.get("ret90") is None],
+             graded=[a for a in pw.get("alerts", []) if a.get("ret30") is not None][-200:]))
     wl = load("watchlist_data.json")
     if wl:
         latest = wl["calls"][max(wl["calls"])] if wl.get("calls") else None

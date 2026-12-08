@@ -1,0 +1,324 @@
+{
+ "period": [
+  "2023-10-03",
+  "2026-09-30"
+ ],
+ "cooldown_days": 30,
+ "patterns": {
+  "parabolic_crash_hold": {
+   "rule": "Up 100%+ in 30 days, and up 10%+ this week while Bitcoin fell 15%+",
+   "name": "Parabolic and holding up in a crash",
+   "cases": 3,
+   "horizons": {
+    "7": {
+     "n": 3,
+     "median": -0.17050100038559457,
+     "rose": 0.0,
+     "fell30": 0.3333333333333333,
+     "beat_market": 0.0
+    },
+    "30": {
+     "n": 3,
+     "median": -0.2127426267441621,
+     "rose": 0.0,
+     "fell30": 0.3333333333333333,
+     "beat_market": 0.0
+    },
+    "90": {
+     "n": 3,
+     "median": -0.3909812045581711,
+     "rose": 0.0,
+     "fell30": 0.6666666666666666,
+     "beat_market": 0.0
+    }
+   },
+   "examples": [
+    {
+     "date": "2026-06-06",
+     "symbol": "WLD",
+     "r30": -21
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "H",
+     "r30": -88
+    },
+    {
+     "date": "2026-06-07",
+     "symbol": "\u5e01\u5b89\u4eba\u751f",
+     "r30": -11
+    }
+   ]
+  },
+  "crash_hold": {
+   "rule": "Up 10%+ in 7 days while Bitcoin fell 15%+",
+   "name": "Holding up in a crash",
+   "cases": 13,
+   "horizons": {
+    "7": {
+     "n": 13,
+     "median": -0.0930174272774944,
+     "rose": 0.38461538461538464,
+     "fell30": 0.07692307692307693,
+     "beat_market": 0.3076923076923077
+    },
+    "30": {
+     "n": 13,
+     "median": -0.10063629981907962,
+     "rose": 0.46153846153846156,
+     "fell30": 0.15384615384615385,
+     "beat_market": 0.46153846153846156
+    },
+    "90": {
+     "n": 13,
+     "median": -0.03290807792319572,
+     "rose": 0.46153846153846156,
+     "fell30": 0.15384615384615385,
+     "beat_market": 0.23076923076923078
+    }
+   },
+   "examples": [
+    {
+     "date": "2026-02-04",
+     "symbol": "KITE",
+     "r30": 93
+    },
+    {
+     "date": "2026-02-04",
+     "symbol": "STABLE",
+     "r30": 3
+    },
+    {
+     "date": "2026-02-04",
+     "symbol": "AWE",
+     "r30": -16
+    },
+    {
+     "date": "2026-02-06",
+     "symbol": "DCR",
+     "r30": 41
+    },
+    {
+     "date": "2026-02-07",
+     "symbol": "M",
+     "r30": -10
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "WLD",
+     "r30": -21
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "FORM",
+     "r30": -11
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "VVV",
+     "r30": -32
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "H",
+     "r30": -88
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "\u5e01\u5b89\u4eba\u751f",
+     "r30": 7
+    },
+    {
+     "date": "2026-06-06",
+     "symbol": "LIT",
+     "r30": 64
+    },
+    {
+     "date": "2026-06-07",
+     "symbol": "DEXE",
+     "r30": 39
+    }
+   ]
+  },
+  "blowoff": {
+   "rule": "Rose 4x+ from its 90-day low, then fell 25%+ from the peak within 7 days",
+   "name": "Blow-off top breaking",
+   "cases": 45,
+   "horizons": {
+    "7": {
+     "n": 45,
+     "median": 0.06952311677627954,
+     "rose": 0.6444444444444445,
+     "fell30": 0.08888888888888889,
+     "beat_market": 0.6222222222222222
+    },
+    "30": {
+     "n": 43,
+     "median": -0.16637374263658722,
+     "rose": 0.3953488372093023,
+     "fell30": 0.3488372093023256,
+     "beat_market": 0.4186046511627907
+    },
+    "90": {
+     "n": 42,
+     "median": -0.22280479052622976,
+     "rose": 0.35714285714285715,
+     "fell30": 0.38095238095238093,
+     "beat_market": 0.5
+    }
+   },
+   "examples": [
+    {
+     "date": "2025-10-17",
+     "symbol": "ZEC",
+     "r30": 229
+    },
+    {
+     "date": "2025-11-09",
+     "symbol": "DASH",
+     "r30": -39
+    },
+    {
+     "date": "2025-11-17",
+     "symbol": "SOON",
+     "r30": -83
+    },
+    {
+     "date": "2025-11-23",
+     "symbol": "ZEC",
+     "r30": -17
+    },
+    {
+     "date": "2026-02-19",
+     "symbol": "H",
+     "r30": -41
+    },
+    {
+     "date": "2026-03-10",
+     "symbol": "VVV",
+     "r30": 32
+    },
+    {
+     "date": "2026-04-23",
+     "symbol": "\u5e01\u5b89\u4eba\u751f",
+     "r30": 25
+    },
+    {
+     "date": "2026-05-15",
+     "symbol": "B",
+     "r30": -53
+    },
+    {
+     "date": "2026-06-09",
+     "symbol": "H",
+     "r30": -33
+    },
+    {
+     "date": "2026-07-17",
+     "symbol": "DEXE",
+     "r30": -95
+    },
+    {
+     "date": "2026-09-02",
+     "symbol": "PROM",
+     "r30": null
+    },
+    {
+     "date": "2026-09-15",
+     "symbol": "USELESS",
+     "r30": null
+    }
+   ]
+  },
+  "parabolic": {
+   "rule": "Up 100%+ in 30 days",
+   "name": "Parabolic run",
+   "cases": 410,
+   "horizons": {
+    "7": {
+     "n": 404,
+     "median": -0.004753771617788893,
+     "rose": 0.4876237623762376,
+     "fell30": 0.04950495049504951,
+     "beat_market": 0.4306930693069307
+    },
+    "30": {
+     "n": 388,
+     "median": -0.07422988590431717,
+     "rose": 0.43556701030927836,
+     "fell30": 0.211340206185567,
+     "beat_market": 0.32989690721649484
+    },
+    "90": {
+     "n": 376,
+     "median": -0.18136668927135868,
+     "rose": 0.3803191489361702,
+     "fell30": 0.43882978723404253,
+     "beat_market": 0.300531914893617
+    }
+   },
+   "examples": [
+    {
+     "date": "2026-09-15",
+     "symbol": "EDGE",
+     "r30": null
+    },
+    {
+     "date": "2026-09-15",
+     "symbol": "PONS",
+     "r30": null
+    },
+    {
+     "date": "2026-09-15",
+     "symbol": "UNI",
+     "r30": null
+    },
+    {
+     "date": "2026-09-19",
+     "symbol": "NEAR",
+     "r30": null
+    },
+    {
+     "date": "2026-09-20",
+     "symbol": "AR",
+     "r30": null
+    },
+    {
+     "date": "2026-09-22",
+     "symbol": "AIOZ",
+     "r30": null
+    },
+    {
+     "date": "2026-09-25",
+     "symbol": "PEAQ",
+     "r30": null
+    },
+    {
+     "date": "2026-09-27",
+     "symbol": "QNT",
+     "r30": null
+    },
+    {
+     "date": "2026-09-27",
+     "symbol": "MARSCOIN",
+     "r30": null
+    },
+    {
+     "date": "2026-09-28",
+     "symbol": "GRT",
+     "r30": null
+    },
+    {
+     "date": "2026-09-30",
+     "symbol": "GRASS",
+     "r30": null
+    },
+    {
+     "date": "2026-09-30",
+     "symbol": "SOON",
+     "r30": null
+    }
+   ]
+  }
+ }
+}

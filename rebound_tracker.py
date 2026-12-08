@@ -318,6 +318,7 @@ tr:last-child td{{border-bottom:none}}
   <a href="prediction_dashboard.html" class="htab">&#128197; 7-Day Prediction</a>
   <a href="prediction_dashboard_3d.html" class="htab">&#9889; 3-Day Prediction</a>
   <a href="rebound_dashboard.html" class="htab active">&#129517; Rebound Radar</a>
+  <a href="pattern_watch.html" class="htab">&#128269; Pattern Watch</a>
 </nav>
 <div class="wrap">
   <div class="label">&#129517; Rebound Radar</div>

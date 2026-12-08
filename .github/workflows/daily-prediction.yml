@@ -87,6 +87,13 @@ jobs:
           CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
         continue-on-error: true
 
+      - name: Pattern Watch (scan the top 200 for written-down patterns, grade old alerts, DM new ones)
+        run: python pattern_tracker.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+        continue-on-error: true
+
       - name: Stock watchlist (daily stats + experimental weekly call)
         run: python watchlist_tracker.py
         continue-on-error: true
@@ -145,7 +152,7 @@ jobs:
           git add site/forecast.json 2>/dev/null || true
           git add rebound_data.json rebound_dashboard.html 2>/dev/null || true
           git add watchlist_data.json watchlist.html 2>/dev/null || true
-          git add site/coins.json site/cmc_rsi.json 2>/dev/null || true
+          git add site/coins.json site/cmc_rsi.json pattern_data.json pattern_watch.html 2>/dev/null || true
           git add -A api llms.txt 2>/dev/null || true
           git add index.html proof.html 2>/dev/null || true   # today's values are baked into the homepage
           git add -A posts site/calls.json 2>/dev/null || true

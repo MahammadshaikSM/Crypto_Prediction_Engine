@@ -69,7 +69,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="./"><img class="brand-icon" src="brand/ichnora/icon.svg" alt="" width="34" height="34">ichnora</a>
-    <nav class="nav-links" aria-label="Primary"><a href="./#today">Today</a><a href="call.html">Calls</a><a href="coins.html" aria-current="page">Coin Checker</a><a href="proof.html">Proof</a><a href="rebound_dashboard.html">Rebound</a><a href="api.html">API</a></nav>
+    <nav class="nav-links" aria-label="Primary"><a href="./#today">Today</a><a href="call.html">Calls</a><a href="coins.html" aria-current="page">Coin Checker</a><a href="proof.html">Proof</a><a href="rebound_dashboard.html">Rebound</a><a href="pattern_watch.html">Patterns</a><a href="api.html">API</a></nav>
     <a class="btn lime sm" href="prediction_dashboard.html">Live dashboard ↗</a>
   </div>
 </header>
@@ -138,7 +138,13 @@ const chg = (v) => v == null ? '<span>–</span>' : `<span class="${v > 0 ? "up"
 const money = (p) => p == null ? "–" : p >= 1000 ? "$" + p.toLocaleString("en-US", { maximumFractionDigits: 0 }) : p >= 1 ? "$" + p.toFixed(2) : "$" + Number(p.toPrecision(4));
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
 const VERDICT = { comeback: ["Comeback candidate", "g"], watch: ["Watching", "o"], unlikely: ["Unlikely to recover", "r"] };
-let DATA = null, BY = {}, sel = [], CMC = {};
+let DATA = null, BY = {}, sel = [], CMC = {}, PAT = {};
+fetch("api/v1/patterns.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((d) => {
+  if (!d) return;
+  const names = Object.fromEntries((d.patterns || []).map((p) => [p.key, [p.name, p.verdict]]));
+  (d.open || []).forEach((a) => { (PAT[a.cmc_id] = PAT[a.cmc_id] || []).push({ date: a.date, name: (names[a.pattern] || [a.pattern])[0], verdict: (names[a.pattern] || [])[1] }); });
+  if (DATA) render();
+}).catch(() => {});
 fetch("site/cmc_rsi.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((d) => {
   if (d && d.values) { CMC = d.values; if (DATA) render(); }
 }).catch(() => {});
@@ -199,6 +205,7 @@ function signals(c) {
   if (c.in7) b.push('<span class="badge g">In today\'s 7-day call</span>');
   if (c.in3) b.push('<span class="badge o">In 3-day call (experimental)</span>');
   if (c.rebound) { const [t, k] = VERDICT[c.rebound.verdict] || [c.rebound.verdict, "n"]; b.push(`<span class="badge ${k}">Rebound Radar: ${esc(t)}</span>`); }
+  (PAT[c.cmc_id] || []).slice(0, 2).forEach((p) => b.push(`<a class="badge ${/falls/.test(p.verdict || "") ? "r" : "o"}" href="pattern_watch.html" title="${esc(p.verdict || "")}, since ${esc(p.date)}">Pattern: ${esc(p.name)}</a>`));
   if (b.length) out.push(b.join(""));
   return out.map((x) => `<div>${x}</div>`).join("");
 }
