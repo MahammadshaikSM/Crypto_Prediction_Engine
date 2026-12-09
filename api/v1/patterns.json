@@ -1,10 +1,10 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-08T11:33:53Z",
+ "generated_at": "2026-12-09T11:33:46Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
- "scanned": "2026-12-08",
+ "scanned": "2026-12-09",
  "note": "A pattern is a warning to look closer, not a trade signal. Each alert is graded 7, 30 and 90 days later.",
  "patterns": [
   {
@@ -350,198 +350,48 @@
  "today": [
   {
    "pattern": "parabolic_crash_hold",
-   "cmc_id": 38849,
-   "id": "pieverse",
-   "symbol": "PIEVERSE",
-   "name": "Pieverse",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
-   "date": "2026-12-08",
-   "price": 4.04994,
-   "r7": 0.132530390015688,
-   "r30": 1.8771747856295424,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": 0.04976123103058305
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 38849,
-   "id": "pieverse",
-   "symbol": "PIEVERSE",
-   "name": "Pieverse",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
-   "date": "2026-12-08",
-   "price": 4.04994,
-   "r7": 0.132530390015688,
-   "r30": 1.8771747856295424,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": 0.04976123103058305
-  },
-  {
-   "pattern": "parabolic",
-   "cmc_id": 38849,
-   "id": "pieverse",
-   "symbol": "PIEVERSE",
-   "name": "Pieverse",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
-   "date": "2026-12-08",
-   "price": 4.04994,
-   "r7": 0.132530390015688,
-   "r30": 1.8771747856295424,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": 0.04976123103058305
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 4030,
-   "id": "algorand",
-   "symbol": "ALGO",
-   "name": "Algorand",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4030.png",
-   "date": "2026-12-08",
-   "price": 0.110952,
-   "r7": 0.4014045369575101,
-   "r30": 0.1649237747259671,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": -0.02559665440911385
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 22691,
-   "id": "starknet-token",
-   "symbol": "STRK",
-   "name": "Starknet",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
-   "date": "2026-12-08",
-   "price": 0.0534071,
-   "r7": 0.8013970776723918,
-   "r30": 0.32811194445549674,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": 0.020398036965122657
-  },
-  {
-   "pattern": "parabolic_crash_hold",
-   "cmc_id": 40092,
-   "id": "o1-exchange",
-   "symbol": "O",
-   "name": "o1.exchange",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
-   "date": "2026-12-08",
-   "price": 0.859555,
-   "r7": 0.4425742806890347,
-   "r30": 1.1035198359383984,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": -0.003834542292232568
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 40092,
-   "id": "o1-exchange",
-   "symbol": "O",
-   "name": "o1.exchange",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
-   "date": "2026-12-08",
-   "price": 0.859555,
-   "r7": 0.4425742806890347,
-   "r30": 1.1035198359383984,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": -0.003834542292232568
-  },
-  {
-   "pattern": "parabolic",
-   "cmc_id": 40092,
-   "id": "o1-exchange",
-   "symbol": "O",
-   "name": "o1.exchange",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
-   "date": "2026-12-08",
-   "price": 0.859555,
-   "r7": 0.4425742806890347,
-   "r30": 1.1035198359383984,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": -0.003834542292232568
-  },
-  {
-   "pattern": "crash_hold",
    "cmc_id": 21259,
    "id": "zetachain",
    "symbol": "ZETA",
    "name": "ZetaChain",
    "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
-   "date": "2026-12-08",
-   "price": 0.0424296,
-   "r7": 0.49126426520362276,
-   "r30": 0.18081074010786846,
-   "btc7": -0.2038947297705822,
+   "date": "2026-12-09",
+   "price": 0.0693652,
+   "r7": 1.479985698963175,
+   "r30": 1.0664577325484403,
+   "btc7": -0.2069009464653443,
    "sent": true,
-   "now": 0.6559029545411694
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 4948,
-   "id": "nervos-network",
-   "symbol": "CKB",
-   "name": "Nervos Network",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4948.png",
-   "date": "2026-12-08",
-   "price": 0.00160051,
-   "r7": 0.938994442916627,
-   "r30": 0.553199541952138,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": -0.07760651292400544
-  },
-  {
-   "pattern": "crash_hold",
-   "cmc_id": 33280,
-   "id": "cheems-pet",
-   "symbol": "CHEEMS",
-   "name": "Cheems (cheems.pet)",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33280.png",
-   "date": "2026-12-08",
-   "price": 3.44018e-07,
-   "r7": 0.18493285157770356,
-   "r30": -0.08239844229281701,
-   "btc7": -0.2038947297705822,
-   "sent": true,
-   "now": 0.1291589393578243
+   "now": -0.4209200002306632
   },
   {
    "pattern": "parabolic",
-   "cmc_id": 38963,
-   "id": "fight-id",
-   "symbol": "FIGHT",
-   "name": "FIGHT",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
-   "date": "2026-12-08",
-   "price": 0.0234734,
-   "r7": 0.08380120415173775,
-   "r30": 5.290826157684711,
-   "btc7": -0.2038947297705822,
+   "cmc_id": 21259,
+   "id": "zetachain",
+   "symbol": "ZETA",
+   "name": "ZetaChain",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
+   "date": "2026-12-09",
+   "price": 0.0693652,
+   "r7": 1.479985698963175,
+   "r30": 1.0664577325484403,
+   "btc7": -0.2069009464653443,
    "sent": true,
-   "now": 0.028304378573193567
+   "now": -0.4209200002306632
   },
   {
    "pattern": "crash_hold",
-   "cmc_id": 34958,
-   "id": "tagger",
-   "symbol": "TAG",
-   "name": "Tagger",
-   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/34958.png",
-   "date": "2026-12-08",
-   "price": 0.000631681,
-   "r7": 0.10650205559477377,
-   "r30": -0.05316211695156092,
-   "btc7": -0.2038947297705822,
+   "cmc_id": 38513,
+   "id": "openeden",
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38513.png",
+   "date": "2026-12-09",
+   "price": 0.0836401,
+   "r7": 1.0006290827590658,
+   "r30": 0.9063748606802677,
+   "btc7": -0.2069009464653443,
    "sent": true,
-   "now": -0.001355114369436472
+   "now": 0.6543260947798963
   }
  ],
  "open": [
@@ -558,7 +408,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.04976123103058305
+   "now": 0.0337091413699957
   },
   {
    "pattern": "crash_hold",
@@ -573,7 +423,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.04976123103058305
+   "now": 0.0337091413699957
   },
   {
    "pattern": "parabolic",
@@ -588,7 +438,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.04976123103058305
+   "now": 0.0337091413699957
   },
   {
    "pattern": "crash_hold",
@@ -603,7 +453,7 @@
    "r30": 0.1649237747259671,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.02559665440911385
+   "now": -0.1364554041387267
   },
   {
    "pattern": "crash_hold",
@@ -618,7 +468,7 @@
    "r30": 0.32811194445549674,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.020398036965122657
+   "now": -0.20350477745468298
   },
   {
    "pattern": "parabolic_crash_hold",
@@ -633,7 +483,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.003834542292232568
+   "now": 0.026262426488124824
   },
   {
    "pattern": "crash_hold",
@@ -648,7 +498,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.003834542292232568
+   "now": 0.026262426488124824
   },
   {
    "pattern": "parabolic",
@@ -663,7 +513,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.003834542292232568
+   "now": 0.026262426488124824
   },
   {
    "pattern": "crash_hold",
@@ -678,7 +528,7 @@
    "r30": 0.18081074010786846,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.6559029545411694
+   "now": -0.05330241152403026
   },
   {
    "pattern": "crash_hold",
@@ -693,7 +543,7 @@
    "r30": 0.553199541952138,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.07760651292400544
+   "now": -0.17580021368188903
   },
   {
    "pattern": "crash_hold",
@@ -708,7 +558,7 @@
    "r30": -0.08239844229281701,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.1291589393578243
+   "now": 0.15873006645001153
   },
   {
    "pattern": "parabolic",
@@ -723,7 +573,7 @@
    "r30": 5.290826157684711,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.028304378573193567
+   "now": 0.12368894152530108
   },
   {
    "pattern": "crash_hold",
@@ -738,7 +588,52 @@
    "r30": -0.05316211695156092,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.001355114369436472
+   "now": -0.05559926608525512
+  },
+  {
+   "pattern": "parabolic_crash_hold",
+   "cmc_id": 21259,
+   "id": "zetachain",
+   "symbol": "ZETA",
+   "name": "ZetaChain",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
+   "date": "2026-12-09",
+   "price": 0.0693652,
+   "r7": 1.479985698963175,
+   "r30": 1.0664577325484403,
+   "btc7": -0.2069009464653443,
+   "sent": true,
+   "now": -0.4209200002306632
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 21259,
+   "id": "zetachain",
+   "symbol": "ZETA",
+   "name": "ZetaChain",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/21259.png",
+   "date": "2026-12-09",
+   "price": 0.0693652,
+   "r7": 1.479985698963175,
+   "r30": 1.0664577325484403,
+   "btc7": -0.2069009464653443,
+   "sent": true,
+   "now": -0.4209200002306632
+  },
+  {
+   "pattern": "crash_hold",
+   "cmc_id": 38513,
+   "id": "openeden",
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38513.png",
+   "date": "2026-12-09",
+   "price": 0.0836401,
+   "r7": 1.0006290827590658,
+   "r30": 0.9063748606802677,
+   "btc7": -0.2069009464653443,
+   "sent": true,
+   "now": 0.6543260947798963
   }
  ],
  "graded": []
