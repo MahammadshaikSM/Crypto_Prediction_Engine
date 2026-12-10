@@ -1,22 +1,22 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-09T11:33:46Z",
+ "generated_at": "2026-12-10T01:39:04Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
  "method": "Buy the 10 picks in equal amounts at the call price, sell at the grading price, minus 0.3% round-trip costs per coin. Bitcoin over the same days for comparison.",
  "model_v2_live": {
   "all": {
-   "calls": 40,
-   "avg": -0.0578,
-   "median": -0.0583,
-   "in_profit": 0.25,
-   "beat_btc": 0.575,
-   "btc_avg": -0.0831,
-   "coin_win": 0.28,
-   "avg_win": 0.1889,
-   "avg_loss": -0.1537,
-   "expectancy": -0.0578
+   "calls": 41,
+   "avg": -0.0512,
+   "median": -0.057,
+   "in_profit": 0.2683,
+   "beat_btc": 0.5854,
+   "btc_avg": -0.0826,
+   "coin_win": 0.2902,
+   "avg_win": 0.1965,
+   "avg_loss": -0.1526,
+   "expectancy": -0.0512
   },
   "review": {
    "model": "v2",
@@ -67,28 +67,28 @@
  },
  "calls_7d": {
   "all": {
-   "calls": 322,
-   "avg": 0.0312,
-   "median": 0.0088,
-   "in_profit": 0.5435,
-   "beat_btc": 0.559,
-   "btc_avg": -0.0093,
-   "coin_win": 0.4306,
-   "avg_win": 0.2461,
-   "avg_loss": -0.1325,
-   "expectancy": 0.0305
+   "calls": 323,
+   "avg": 0.0317,
+   "median": 0.0089,
+   "in_profit": 0.5449,
+   "beat_btc": 0.5604,
+   "btc_avg": -0.0095,
+   "coin_win": 0.4314,
+   "avg_win": 0.2465,
+   "avg_loss": -0.1324,
+   "expectancy": 0.0311
   },
   "last_30": {
    "calls": 30,
-   "avg": -0.0575,
+   "avg": -0.0492,
    "median": -0.0665,
-   "in_profit": 0.3333,
-   "beat_btc": 0.7333,
-   "btc_avg": -0.1013,
-   "coin_win": 0.2967,
-   "avg_win": 0.1885,
-   "avg_loss": -0.1613,
-   "expectancy": -0.0575
+   "in_profit": 0.3667,
+   "beat_btc": 0.7667,
+   "btc_avg": -0.1022,
+   "coin_win": 0.3067,
+   "avg_win": 0.2008,
+   "avg_loss": -0.1598,
+   "expectancy": -0.0492
   },
   "by_market_light": {
    "trade": {
@@ -104,16 +104,16 @@
     "expectancy": 0.0382
    },
    "caution": {
-    "calls": 169,
-    "avg": 0.026,
-    "median": 0.0032,
-    "in_profit": 0.503,
-    "beat_btc": 0.574,
-    "btc_avg": -0.0215,
-    "coin_win": 0.4216,
-    "avg_win": 0.2575,
-    "avg_loss": -0.1458,
-    "expectancy": 0.0243
+    "calls": 170,
+    "avg": 0.0271,
+    "median": 0.0043,
+    "in_profit": 0.5059,
+    "beat_btc": 0.5765,
+    "btc_avg": -0.0217,
+    "coin_win": 0.4233,
+    "avg_win": 0.2581,
+    "avg_loss": -0.1454,
+    "expectancy": 0.0254
    }
   },
   "backtest_held_out": {
@@ -2704,33 +2704,41 @@
     "btc": -0.1864,
     "market": -0.1393,
     "light": "caution"
+   },
+   {
+    "date": "2026-12-03",
+    "end": "2026-12-10",
+    "basket": 0.2092,
+    "btc": -0.0636,
+    "market": -0.0609,
+    "light": "caution"
    }
   ]
  },
  "calls_3d": {
   "all": {
-   "calls": 48,
-   "avg": -0.0305,
-   "median": -0.0319,
-   "in_profit": 0.2917,
-   "beat_btc": 0.4583,
-   "btc_avg": -0.0312,
-   "coin_win": 0.3312,
-   "avg_win": 0.1044,
-   "avg_loss": -0.0974,
-   "expectancy": -0.0305
+   "calls": 49,
+   "avg": -0.0319,
+   "median": -0.0326,
+   "in_profit": 0.2857,
+   "beat_btc": 0.449,
+   "btc_avg": -0.0299,
+   "coin_win": 0.3286,
+   "avg_win": 0.1054,
+   "avg_loss": -0.0991,
+   "expectancy": -0.0319
   },
   "last_30": {
    "calls": 30,
-   "avg": -0.0176,
-   "median": -0.0242,
-   "in_profit": 0.4,
-   "beat_btc": 0.6333,
-   "btc_avg": -0.0419,
-   "coin_win": 0.3867,
-   "avg_win": 0.1139,
-   "avg_loss": -0.1005,
-   "expectancy": -0.0176
+   "avg": -0.0214,
+   "median": -0.0257,
+   "in_profit": 0.3667,
+   "beat_btc": 0.6,
+   "btc_avg": -0.04,
+   "coin_win": 0.3833,
+   "avg_win": 0.1126,
+   "avg_loss": -0.1047,
+   "expectancy": -0.0214
   },
   "by_market_light": {
    "trade": {
@@ -2746,16 +2754,16 @@
     "expectancy": -0.0592
    },
    "caution": {
-    "calls": 46,
-    "avg": -0.0293,
-    "median": -0.0303,
-    "in_profit": 0.3043,
-    "beat_btc": 0.4783,
-    "btc_avg": -0.0321,
-    "coin_win": 0.3391,
-    "avg_win": 0.1057,
-    "avg_loss": -0.0985,
-    "expectancy": -0.0293
+    "calls": 47,
+    "avg": -0.0307,
+    "median": -0.0311,
+    "in_profit": 0.2979,
+    "beat_btc": 0.4681,
+    "btc_avg": -0.0307,
+    "coin_win": 0.3362,
+    "avg_win": 0.1067,
+    "avg_loss": -0.1003,
+    "expectancy": -0.0307
    }
   },
   "backtest_held_out": {
@@ -3153,6 +3161,14 @@
     "basket": -0.0134,
     "btc": 0.0799,
     "market": 0.0217,
+    "light": "caution"
+   },
+   {
+    "date": "2026-12-07",
+    "end": "2026-12-10",
+    "basket": -0.0976,
+    "btc": 0.0329,
+    "market": -0.0095,
     "light": "caution"
    }
   ]

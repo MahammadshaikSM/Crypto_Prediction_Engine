@@ -591,6 +591,18 @@
     "3_update_7d_2026-12-03",
     "4_result_7d_2026-12-02"
    ]
+  },
+  "2026-12-10": {
+   "telegram_me": [
+    "1_call_7d",
+    "3_update_7d_2026-12-04",
+    "4_result_7d_2026-12-03"
+   ],
+   "telegram_channel": [
+    "1_call_7d",
+    "3_update_7d_2026-12-04",
+    "4_result_7d_2026-12-03"
+   ]
   }
  },
  "calls": {
@@ -817,6 +829,10 @@
   "7d_2026-12-09": {
    "telegram_me": 204,
    "telegram_channel": 154
+  },
+  "7d_2026-12-10": {
+   "telegram_me": 208,
+   "telegram_channel": 157
   }
  }
 }
