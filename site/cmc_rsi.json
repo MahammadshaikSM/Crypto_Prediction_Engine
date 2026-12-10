@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T01:38:06Z",
- "coins": 123,
+ "generated_at": "2026-12-10T11:32:50Z",
+ "coins": 121,
  "source": "CoinMarketCap MCP get_crypto_technical_analysis (current values; RSI over 7, 14 and 21 periods)",
  "note": "Display only. Ichnora's model uses its own 14-day RSI from CoinMarketCap daily closes.",
  "values": {
@@ -108,11 +108,6 @@
    "rsi7": 45.33,
    "rsi14": 40.05,
    "rsi21": 38.41
-  },
-  "14588": {
-   "rsi7": 48.92,
-   "rsi14": 43.72,
-   "rsi21": 42.2
   },
   "28752": {
    "rsi7": 33.44,
@@ -243,11 +238,6 @@
    "rsi7": 46.01,
    "rsi14": 42.03,
    "rsi21": 42.0
-  },
-  "2682": {
-   "rsi7": 47.85,
-   "rsi14": 43.38,
-   "rsi21": 43.57
   },
   "13855": {
    "rsi7": 31.51,

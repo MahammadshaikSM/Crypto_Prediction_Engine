@@ -1,6 +1,6 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-10T01:39:04Z",
+ "generated_at": "2026-12-10T11:33:44Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
@@ -347,7 +347,23 @@
    }
   }
  ],
- "today": [],
+ "today": [
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38513,
+   "id": "openeden",
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38513.png",
+   "date": "2026-12-10",
+   "price": 0.106511,
+   "r7": 1.5294898557745968,
+   "r30": 1.3294687828743768,
+   "btc7": -0.14340485456519048,
+   "sent": true,
+   "now": 0.34244350348790276
+  }
+ ],
  "open": [
   {
    "pattern": "parabolic_crash_hold",
@@ -362,7 +378,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.055679837232156304
+   "now": 0.04540808011970543
   },
   {
    "pattern": "crash_hold",
@@ -377,7 +393,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.055679837232156304
+   "now": 0.04540808011970543
   },
   {
    "pattern": "parabolic",
@@ -392,7 +408,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.055679837232156304
+   "now": 0.04540808011970543
   },
   {
    "pattern": "crash_hold",
@@ -407,7 +423,7 @@
    "r30": 0.1649237747259671,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.1598285745187108
+   "now": -0.17510995745908142
   },
   {
    "pattern": "crash_hold",
@@ -422,7 +438,7 @@
    "r30": 0.32811194445549674,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.18794879332523207
+   "now": -0.22327181217478576
   },
   {
    "pattern": "parabolic_crash_hold",
@@ -437,7 +453,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.06401219235534661
+   "now": -0.20154149530861898
   },
   {
    "pattern": "crash_hold",
@@ -452,7 +468,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.06401219235534661
+   "now": -0.20154149530861898
   },
   {
    "pattern": "parabolic",
@@ -467,7 +483,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.06401219235534661
+   "now": -0.20154149530861898
   },
   {
    "pattern": "crash_hold",
@@ -482,7 +498,7 @@
    "r30": 0.18081074010786846,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.2359178498029676
+   "now": -0.246808831570413
   },
   {
    "pattern": "crash_hold",
@@ -497,7 +513,7 @@
    "r30": 0.553199541952138,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.09197068434436528
+   "now": -0.16926479684600537
   },
   {
    "pattern": "crash_hold",
@@ -527,7 +543,7 @@
    "r30": 5.290826157684711,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.20601617149624696
+   "now": 0.2221706271779973
   },
   {
    "pattern": "crash_hold",
@@ -542,7 +558,7 @@
    "r30": -0.05316211695156092,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.06482702503320503
+   "now": -0.07755813456475669
   },
   {
    "pattern": "parabolic_crash_hold",
@@ -557,7 +573,7 @@
    "r30": 1.0664577325484403,
    "btc7": -0.2069009464653443,
    "sent": true,
-   "now": -0.5326229867426318
+   "now": -0.5392848287037304
   },
   {
    "pattern": "parabolic",
@@ -572,7 +588,7 @@
    "r30": 1.0664577325484403,
    "btc7": -0.2069009464653443,
    "sent": true,
-   "now": -0.5326229867426318
+   "now": -0.5392848287037304
   },
   {
    "pattern": "crash_hold",
@@ -587,7 +603,22 @@
    "r30": 0.9063748606802677,
    "btc7": -0.2069009464653443,
    "sent": true,
-   "now": 0.6543260947798963
+   "now": 0.7095268896139533
+  },
+  {
+   "pattern": "parabolic",
+   "cmc_id": 38513,
+   "id": "openeden",
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38513.png",
+   "date": "2026-12-10",
+   "price": 0.106511,
+   "r7": 1.5294898557745968,
+   "r30": 1.3294687828743768,
+   "btc7": -0.14340485456519048,
+   "sent": true,
+   "now": 0.34244350348790276
   }
  ],
  "graded": []
