@@ -1,10 +1,10 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-12T11:33:47Z",
+ "generated_at": "2026-12-13T03:06:10Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
- "scanned": "2026-12-12",
+ "scanned": "2026-12-13",
  "note": "A pattern is a warning to look closer, not a trade signal. Each alert is graded 7, 30 and 90 days later.",
  "patterns": [
   {
@@ -362,7 +362,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.11252512382899482
+   "now": 0.13001921016113815
   },
   {
    "pattern": "crash_hold",
@@ -377,7 +377,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.11252512382899482
+   "now": 0.13001921016113815
   },
   {
    "pattern": "parabolic",
@@ -392,7 +392,7 @@
    "r30": 1.8771747856295424,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.11252512382899482
+   "now": 0.13001921016113815
   },
   {
    "pattern": "crash_hold",
@@ -407,7 +407,7 @@
    "r30": 0.1649237747259671,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.10736624846780585
+   "now": -0.17242321003677263
   },
   {
    "pattern": "crash_hold",
@@ -422,7 +422,7 @@
    "r30": 0.32811194445549674,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.2910642966946343
+   "now": -0.31107848956412154
   },
   {
    "pattern": "parabolic_crash_hold",
@@ -437,7 +437,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.1676041672726004
+   "now": -0.2926595738492591
   },
   {
    "pattern": "crash_hold",
@@ -452,7 +452,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.1676041672726004
+   "now": -0.2926595738492591
   },
   {
    "pattern": "parabolic",
@@ -467,7 +467,7 @@
    "r30": 1.1035198359383984,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.1676041672726004
+   "now": -0.2926595738492591
   },
   {
    "pattern": "crash_hold",
@@ -497,7 +497,7 @@
    "r30": 0.553199541952138,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": -0.22028603382671785
+   "now": -0.2622351625419398
   },
   {
    "pattern": "crash_hold",
@@ -527,7 +527,7 @@
    "r30": 5.290826157684711,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.2037881176139802
+   "now": 0.3439169442858725
   },
   {
    "pattern": "crash_hold",
@@ -542,7 +542,7 @@
    "r30": -0.05316211695156092,
    "btc7": -0.2038947297705822,
    "sent": true,
-   "now": 0.21857076594040348
+   "now": 0.292411834454416
   },
   {
    "pattern": "parabolic_crash_hold",
