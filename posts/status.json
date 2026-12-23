@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "secrets_visible": {
   "TELEGRAM_BOT_TOKEN": true,
   "TELEGRAM_CHAT_ID": true,
@@ -13,7 +13,5 @@
   "telegram_me",
   "telegram_channel"
  ],
- "errors": {
-  "telegram_channel": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- }
+ "errors": {}
 }
