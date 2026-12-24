@@ -1,10 +1,250 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-23T11:33:13Z",
+ "generated_at": "2026-12-24T11:33:38Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
  "calls": [
+  {
+   "date": "2026-12-24",
+   "end": "2026-12-27",
+   "horizon": 3,
+   "model": "3d-tuned",
+   "status": "open",
+   "graded_on": null,
+   "hits": null,
+   "up": null,
+   "actual_top10": [],
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "SKYAI",
+     "name": "SKYAI",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
+     "start": 0.08568741595942488,
+     "now": 0.08568741595942488,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 2,
+     "symbol": "STRK",
+     "name": "Starknet",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
+     "start": 0.05925136771921644,
+     "now": 0.05925136771921644,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 3,
+     "symbol": "USELESS",
+     "name": "Useless Coin",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36828.png",
+     "start": 0.11946821222313805,
+     "now": 0.11946821222313805,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 4,
+     "symbol": "WLD",
+     "name": "Worldcoin",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/13502.png",
+     "start": 0.26794631044339123,
+     "now": 0.26794631044339123,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 5,
+     "symbol": "WEMIX",
+     "name": "WEMIX",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
+     "start": 0.15251971839519315,
+     "now": 0.15251971839519315,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 6,
+     "symbol": "VVV",
+     "name": "Venice Token",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
+     "start": 34.12492304736316,
+     "now": 34.12492304736316,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 7,
+     "symbol": "COW",
+     "name": "CoW Protocol",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/19269.png",
+     "start": 0.10732501746842633,
+     "now": 0.10732501746842633,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 8,
+     "symbol": "INIT",
+     "name": "Initia",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
+     "start": 0.24596754154150186,
+     "now": 0.24596754154150186,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 9,
+     "symbol": "PUMP",
+     "name": "Pump.fun",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36507.png",
+     "start": 0.00301307604249496,
+     "now": 0.00301307604249496,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 10,
+     "symbol": "VIRTUAL",
+     "name": "Virtuals Protocol",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/29420.png",
+     "start": 0.3202587391999486,
+     "now": 0.3202587391999486,
+     "change": 0.0,
+     "hit": null
+    }
+   ],
+   "light": {
+    "state": "trade",
+    "btc7": 6.86,
+    "as_of": "2026-12-24"
+   },
+   "basket": null,
+   "btc": null
+  },
+  {
+   "date": "2026-12-24",
+   "end": "2026-12-31",
+   "horizon": 7,
+   "model": "v2",
+   "status": "open",
+   "graded_on": null,
+   "hits": null,
+   "up": null,
+   "actual_top10": [],
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "SKYAI",
+     "name": "SKYAI",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
+     "start": 0.08568741595942488,
+     "now": 0.08568741595942488,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 2,
+     "symbol": "INIT",
+     "name": "Initia",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
+     "start": 0.24596754154150186,
+     "now": 0.24596754154150186,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 3,
+     "symbol": "FIGHT",
+     "name": "FIGHT",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
+     "start": 0.02543150836188487,
+     "now": 0.02543150836188487,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 4,
+     "symbol": "WEMIX",
+     "name": "WEMIX",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
+     "start": 0.15251971839519315,
+     "now": 0.15251971839519315,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 5,
+     "symbol": "CAP",
+     "name": "Cap",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
+     "start": 0.09100228133998442,
+     "now": 0.09100228133998442,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 6,
+     "symbol": "ICNT",
+     "name": "Impossible Cloud Network",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
+     "start": 0.3404065073211815,
+     "now": 0.3404065073211815,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 7,
+     "symbol": "EDGE",
+     "name": "edgeX",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39720.png",
+     "start": 0.22041911281763524,
+     "now": 0.22041911281763524,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 8,
+     "symbol": "STRK",
+     "name": "Starknet",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
+     "start": 0.05925136771921644,
+     "now": 0.05925136771921644,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 9,
+     "symbol": "GENIUS",
+     "name": "Genius Terminal",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
+     "start": 0.20114695892022025,
+     "now": 0.20114695892022025,
+     "change": 0.0,
+     "hit": null
+    },
+    {
+     "rank": 10,
+     "symbol": "SPK",
+     "name": "Spark",
+     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36569.png",
+     "start": 0.01594780768303926,
+     "now": 0.01594780768303926,
+     "change": 0.0,
+     "hit": null
+    }
+   ],
+   "light": {
+    "state": "trade",
+    "btc7": 6.86,
+    "as_of": "2026-12-24"
+   },
+   "basket": null,
+   "btc": null
+  },
   {
    "date": "2026-12-23",
    "end": "2026-12-26",
@@ -22,8 +262,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.10538307108376768,
-     "now": 0.10538307108376768,
-     "change": 0.0,
+     "now": 0.08568741595942488,
+     "change": -18.69,
      "hit": null
     },
     {
@@ -32,8 +272,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.24188504505711309,
-     "now": 0.24188504505711309,
-     "change": 0.0,
+     "now": 0.24596754154150186,
+     "change": 1.69,
      "hit": null
     },
     {
@@ -42,8 +282,8 @@
      "name": "Starknet",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
      "start": 0.05252616238655629,
-     "now": 0.05252616238655629,
-     "change": 0.0,
+     "now": 0.05925136771921644,
+     "change": 12.8,
      "hit": null
     },
     {
@@ -52,8 +292,8 @@
      "name": "MultiversX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/6892.png",
      "start": 2.4289183347018004,
-     "now": 2.4289183347018004,
-     "change": 0.0,
+     "now": 2.4040930001736207,
+     "change": -1.02,
      "hit": null
     },
     {
@@ -62,8 +302,8 @@
      "name": "World Liberty Financial",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33251.png",
      "start": 0.007326478831474057,
-     "now": 0.007326478831474057,
-     "change": 0.0,
+     "now": 0.006759830676695535,
+     "change": -7.73,
      "hit": null
     },
     {
@@ -72,8 +312,8 @@
      "name": "Useless Coin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36828.png",
      "start": 0.10804942280694434,
-     "now": 0.10804942280694434,
-     "change": 0.0,
+     "now": 0.11946821222313805,
+     "change": 10.57,
      "hit": null
     },
     {
@@ -82,8 +322,8 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1487196820724204,
-     "now": 0.1487196820724204,
-     "change": 0.0,
+     "now": 0.15251971839519315,
+     "change": 2.56,
      "hit": null
     },
     {
@@ -92,8 +332,8 @@
      "name": "Worldcoin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/13502.png",
      "start": 0.2437609884113602,
-     "now": 0.2437609884113602,
-     "change": 0.0,
+     "now": 0.26794631044339123,
+     "change": 9.92,
      "hit": null
     },
     {
@@ -102,8 +342,8 @@
      "name": "Zcash",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/1437.png",
      "start": 705.7811691267979,
-     "now": 705.7811691267979,
-     "change": 0.0,
+     "now": 747.704194096178,
+     "change": 5.94,
      "hit": null
     },
     {
@@ -112,8 +352,8 @@
      "name": "Virtuals Protocol",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/29420.png",
      "start": 0.29738170543025294,
-     "now": 0.29738170543025294,
-     "change": 0.0,
+     "now": 0.3202587391999486,
+     "change": 7.69,
      "hit": null
     }
    ],
@@ -142,8 +382,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.0968138697782424,
-     "now": 0.0968138697782424,
-     "change": 0.0,
+     "now": 0.09100228133998442,
+     "change": -6.0,
      "hit": null
     },
     {
@@ -152,8 +392,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.24188504505711309,
-     "now": 0.24188504505711309,
-     "change": 0.0,
+     "now": 0.24596754154150186,
+     "change": 1.69,
      "hit": null
     },
     {
@@ -162,8 +402,8 @@
      "name": "FIGHT",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
      "start": 0.025599489736304746,
-     "now": 0.025599489736304746,
-     "change": 0.0,
+     "now": 0.02543150836188487,
+     "change": -0.66,
      "hit": null
     },
     {
@@ -172,8 +412,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.10538307108376768,
-     "now": 0.10538307108376768,
-     "change": 0.0,
+     "now": 0.08568741595942488,
+     "change": -18.69,
      "hit": null
     },
     {
@@ -182,8 +422,8 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.2041247344841539,
-     "now": 0.2041247344841539,
-     "change": 0.0,
+     "now": 0.20114695892022025,
+     "change": -1.46,
      "hit": null
     },
     {
@@ -192,8 +432,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.39992411861911376,
-     "now": 0.39992411861911376,
-     "change": 0.0,
+     "now": 0.3404065073211815,
+     "change": -14.88,
      "hit": null
     },
     {
@@ -202,8 +442,8 @@
      "name": "Starknet",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
      "start": 0.05252616238655629,
-     "now": 0.05252616238655629,
-     "change": 0.0,
+     "now": 0.05925136771921644,
+     "change": 12.8,
      "hit": null
     },
     {
@@ -212,8 +452,8 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1487196820724204,
-     "now": 0.1487196820724204,
-     "change": 0.0,
+     "now": 0.15251971839519315,
+     "change": 2.56,
      "hit": null
     },
     {
@@ -222,8 +462,8 @@
      "name": "Monad",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/30495.png",
      "start": 0.008378083716748724,
-     "now": 0.008378083716748724,
-     "change": 0.0,
+     "now": 0.008617599465077732,
+     "change": 2.86,
      "hit": null
     },
     {
@@ -232,8 +472,8 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 3.947154544160205,
-     "now": 3.947154544160205,
-     "change": 0.0,
+     "now": 4.096113066546772,
+     "change": 3.77,
      "hit": null
     }
    ],
@@ -262,8 +502,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.10185865456819065,
-     "now": 0.10538307108376768,
-     "change": 3.46,
+     "now": 0.08568741595942488,
+     "change": -15.88,
      "hit": null
     },
     {
@@ -272,8 +512,8 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1688835713547581,
-     "now": 0.1487196820724204,
-     "change": -11.94,
+     "now": 0.15251971839519315,
+     "change": -9.69,
      "hit": null
     },
     {
@@ -282,8 +522,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.218218727402878,
-     "now": 0.24188504505711309,
-     "change": 10.85,
+     "now": 0.24596754154150186,
+     "change": 12.72,
      "hit": null
     },
     {
@@ -292,8 +532,8 @@
      "name": "edgeX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39720.png",
      "start": 0.24100393279877053,
-     "now": 0.2288721962799776,
-     "change": -5.03,
+     "now": 0.22041911281763524,
+     "change": -8.54,
      "hit": null
     },
     {
@@ -302,8 +542,8 @@
      "name": "Worldcoin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/13502.png",
      "start": 0.26326241485395596,
-     "now": 0.2437609884113602,
-     "change": -7.41,
+     "now": 0.26794631044339123,
+     "change": 1.78,
      "hit": null
     },
     {
@@ -312,8 +552,8 @@
      "name": "Venice Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
      "start": 29.171408580884684,
-     "now": 30.117600029884535,
-     "change": 3.24,
+     "now": 34.12492304736316,
+     "change": 16.98,
      "hit": null
     },
     {
@@ -322,8 +562,8 @@
      "name": "Useless Coin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36828.png",
      "start": 0.10918574262029572,
-     "now": 0.10804942280694434,
-     "change": -1.04,
+     "now": 0.11946821222313805,
+     "change": 9.42,
      "hit": null
     },
     {
@@ -332,8 +572,8 @@
      "name": "MultiversX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/6892.png",
      "start": 2.3224254832229585,
-     "now": 2.4289183347018004,
-     "change": 4.59,
+     "now": 2.4040930001736207,
+     "change": 3.52,
      "hit": null
     },
     {
@@ -342,8 +582,8 @@
      "name": "CoW Protocol",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/19269.png",
      "start": 0.10225755209997311,
-     "now": 0.10108656334511387,
-     "change": -1.15,
+     "now": 0.10732501746842633,
+     "change": 4.96,
      "hit": null
     },
     {
@@ -352,8 +592,8 @@
      "name": "Fluid",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/10508.png",
      "start": 1.0885745560906264,
-     "now": 1.1245457199300335,
-     "change": 3.3,
+     "now": 1.1620751222610564,
+     "change": 6.75,
      "hit": null
     }
    ],
@@ -382,8 +622,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.09623223421318493,
-     "now": 0.0968138697782424,
-     "change": 0.6,
+     "now": 0.09100228133998442,
+     "change": -5.43,
      "hit": null
     },
     {
@@ -392,8 +632,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.10185865456819065,
-     "now": 0.10538307108376768,
-     "change": 3.46,
+     "now": 0.08568741595942488,
+     "change": -15.88,
      "hit": null
     },
     {
@@ -402,8 +642,8 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.2062663178141704,
-     "now": 0.2041247344841539,
-     "change": -1.04,
+     "now": 0.20114695892022025,
+     "change": -2.48,
      "hit": null
     },
     {
@@ -412,8 +652,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.218218727402878,
-     "now": 0.24188504505711309,
-     "change": 10.85,
+     "now": 0.24596754154150186,
+     "change": 12.72,
      "hit": null
     },
     {
@@ -422,8 +662,8 @@
      "name": "FIGHT",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38963.png",
      "start": 0.028691311450014873,
-     "now": 0.025599489736304746,
-     "change": -10.78,
+     "now": 0.02543150836188487,
+     "change": -11.36,
      "hit": null
     },
     {
@@ -432,8 +672,8 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 3.7456427961500993,
-     "now": 3.947154544160205,
-     "change": 5.38,
+     "now": 4.096113066546772,
+     "change": 9.36,
      "hit": null
     },
     {
@@ -442,8 +682,8 @@
      "name": "Monad",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/30495.png",
      "start": 0.007467530185771401,
-     "now": 0.008378083716748724,
-     "change": 12.19,
+     "now": 0.008617599465077732,
+     "change": 15.4,
      "hit": null
     },
     {
@@ -452,8 +692,8 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1688835713547581,
-     "now": 0.1487196820724204,
-     "change": -11.94,
+     "now": 0.15251971839519315,
+     "change": -9.69,
      "hit": null
     },
     {
@@ -462,8 +702,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.465488965696995,
-     "now": 0.39992411861911376,
-     "change": -14.09,
+     "now": 0.3404065073211815,
+     "change": -26.87,
      "hit": null
     },
     {
@@ -472,8 +712,8 @@
      "name": "KuCoin Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2087.png",
      "start": 2.4902517213480255,
-     "now": 2.5049936727980793,
-     "change": 0.59,
+     "now": 2.554157741363223,
+     "change": 2.57,
      "hit": null
     }
    ],
@@ -490,11 +730,22 @@
    "end": "2026-12-24",
    "horizon": 3,
    "model": "3d-tuned",
-   "status": "open",
-   "graded_on": null,
-   "hits": null,
-   "up": null,
-   "actual_top10": [],
+   "status": "graded",
+   "graded_on": "2026-12-24",
+   "hits": 2,
+   "up": 4,
+   "actual_top10": [
+    "STRK",
+    "ZEC",
+    "PLUME",
+    "WLD",
+    "SENT",
+    "SYRUP",
+    "VVV",
+    "KAS",
+    "PUMP",
+    "JTO"
+   ],
    "picks": [
     {
      "rank": 1,
@@ -502,9 +753,9 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.32148059814285107,
-     "now": 0.24188504505711309,
-     "change": -24.76,
-     "hit": null
+     "now": 0.24596754154150186,
+     "change": -23.49,
+     "hit": false
     },
     {
      "rank": 2,
@@ -512,9 +763,9 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1610335223534081,
-     "now": 0.1487196820724204,
-     "change": -7.65,
-     "hit": null
+     "now": 0.15251971839519315,
+     "change": -5.29,
+     "hit": false
     },
     {
      "rank": 3,
@@ -522,9 +773,9 @@
      "name": "Useless Coin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36828.png",
      "start": 0.1225951229072692,
-     "now": 0.10804942280694434,
-     "change": -11.86,
-     "hit": null
+     "now": 0.11946821222313805,
+     "change": -2.55,
+     "hit": false
     },
     {
      "rank": 4,
@@ -532,9 +783,9 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.08120098158752818,
-     "now": 0.10538307108376768,
-     "change": 29.78,
-     "hit": null
+     "now": 0.08568741595942488,
+     "change": 5.53,
+     "hit": false
     },
     {
      "rank": 5,
@@ -542,9 +793,9 @@
      "name": "Starknet",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/22691.png",
      "start": 0.05090432615334785,
-     "now": 0.05252616238655629,
-     "change": 3.19,
-     "hit": null
+     "now": 0.05925136771921644,
+     "change": 16.4,
+     "hit": true
     },
     {
      "rank": 6,
@@ -552,9 +803,9 @@
      "name": "AIOZ Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/9104.png",
      "start": 0.06771412877548537,
-     "now": 0.06133474222137341,
-     "change": -9.42,
-     "hit": null
+     "now": 0.06119557193900394,
+     "change": -9.63,
+     "hit": false
     },
     {
      "rank": 7,
@@ -562,9 +813,9 @@
      "name": "Venice Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
      "start": 30.298411564482134,
-     "now": 30.117600029884535,
-     "change": -0.6,
-     "hit": null
+     "now": 34.12492304736316,
+     "change": 12.63,
+     "hit": true
     },
     {
      "rank": 8,
@@ -572,9 +823,9 @@
      "name": "edgeX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39720.png",
      "start": 0.2102986378428481,
-     "now": 0.2288721962799776,
-     "change": 8.83,
-     "hit": null
+     "now": 0.22041911281763524,
+     "change": 4.81,
+     "hit": false
     },
     {
      "rank": 9,
@@ -582,9 +833,9 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.4227177285060899,
-     "now": 0.39992411861911376,
-     "change": -5.39,
-     "hit": null
+     "now": 0.3404065073211815,
+     "change": -19.47,
+     "hit": false
     },
     {
      "rank": 10,
@@ -592,9 +843,9 @@
      "name": "MultiversX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/6892.png",
      "start": 2.483597319825079,
-     "now": 2.4289183347018004,
-     "change": -2.2,
-     "hit": null
+     "now": 2.4040930001736207,
+     "change": -3.2,
+     "hit": false
     }
    ],
    "light": {
@@ -602,8 +853,8 @@
     "btc7": -2.47,
     "as_of": "2026-12-21"
    },
-   "basket": null,
-   "btc": null
+   "basket": -0.027260000000000006,
+   "btc": 0.07235423844670152
   },
   {
    "date": "2026-12-21",
@@ -622,8 +873,8 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.20154394371128392,
-     "now": 0.2041247344841539,
-     "change": 1.28,
+     "now": 0.20114695892022025,
+     "change": -0.2,
      "hit": null
     },
     {
@@ -632,8 +883,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.32148059814285107,
-     "now": 0.24188504505711309,
-     "change": -24.76,
+     "now": 0.24596754154150186,
+     "change": -23.49,
      "hit": null
     },
     {
@@ -652,8 +903,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.08120098158752818,
-     "now": 0.10538307108376768,
-     "change": 29.78,
+     "now": 0.08568741595942488,
+     "change": 5.53,
      "hit": null
     },
     {
@@ -662,8 +913,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.09181053640027641,
-     "now": 0.0968138697782424,
-     "change": 5.45,
+     "now": 0.09100228133998442,
+     "change": -0.88,
      "hit": null
     },
     {
@@ -672,8 +923,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.4227177285060899,
-     "now": 0.39992411861911376,
-     "change": -5.39,
+     "now": 0.3404065073211815,
+     "change": -19.47,
      "hit": null
     },
     {
@@ -682,8 +933,8 @@
      "name": "Predict.fun",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/42642.png",
      "start": 0.7300999301380089,
-     "now": 0.6941232197305115,
-     "change": -4.93,
+     "now": 0.7096221504205329,
+     "change": -2.8,
      "hit": null
     },
     {
@@ -692,8 +943,8 @@
      "name": "Prom",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4120.png",
      "start": 3.658627854811527,
-     "now": 3.744581346343464,
-     "change": 2.35,
+     "now": 3.9243783969137023,
+     "change": 7.26,
      "hit": null
     },
     {
@@ -702,8 +953,8 @@
      "name": "Kite",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
      "start": 0.05937600005334249,
-     "now": 0.06002708906332706,
-     "change": 1.1,
+     "now": 0.06086048209332378,
+     "change": 2.5,
      "hit": null
     },
     {
@@ -712,8 +963,8 @@
      "name": "WEMIX",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/7548.png",
      "start": 0.1610335223534081,
-     "now": 0.1487196820724204,
-     "change": -7.65,
+     "now": 0.15251971839519315,
+     "change": -5.29,
      "hit": null
     }
    ],
@@ -873,8 +1124,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.30787863108774166,
-     "now": 0.24188504505711309,
-     "change": -21.43,
+     "now": 0.24596754154150186,
+     "change": -20.11,
      "hit": null
     },
     {
@@ -893,8 +1144,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.09394346308540326,
-     "now": 0.10538307108376768,
-     "change": 12.18,
+     "now": 0.08568741595942488,
+     "change": -8.79,
      "hit": null
     },
     {
@@ -903,8 +1154,8 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.23011658518232186,
-     "now": 0.2041247344841539,
-     "change": -11.3,
+     "now": 0.20114695892022025,
+     "change": -12.59,
      "hit": null
     },
     {
@@ -913,8 +1164,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.09139847897684714,
-     "now": 0.0968138697782424,
-     "change": 5.93,
+     "now": 0.09100228133998442,
+     "change": -0.43,
      "hit": null
     },
     {
@@ -923,8 +1174,8 @@
      "name": "Kite",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
      "start": 0.06353792033743126,
-     "now": 0.06002708906332706,
-     "change": -5.53,
+     "now": 0.06086048209332378,
+     "change": -4.21,
      "hit": null
     },
     {
@@ -933,8 +1184,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.519645836089916,
-     "now": 0.39992411861911376,
-     "change": -23.04,
+     "now": 0.3404065073211815,
+     "change": -34.49,
      "hit": null
     },
     {
@@ -943,8 +1194,8 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 3.8037027861879302,
-     "now": 3.947154544160205,
-     "change": 3.77,
+     "now": 4.096113066546772,
+     "change": 7.69,
      "hit": null
     },
     {
@@ -953,8 +1204,8 @@
      "name": "Prom",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4120.png",
      "start": 3.7991828154362417,
-     "now": 3.744581346343464,
-     "change": -1.44,
+     "now": 3.9243783969137023,
+     "change": 3.3,
      "hit": null
     },
     {
@@ -963,8 +1214,8 @@
      "name": "Predict.fun",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/42642.png",
      "start": 0.7359517832256391,
-     "now": 0.6941232197305115,
-     "change": -5.68,
+     "now": 0.7096221504205329,
+     "change": -3.58,
      "hit": null
     }
    ],
@@ -1124,8 +1375,8 @@
      "name": "SKYAI",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36300.png",
      "start": 0.06939116085082393,
-     "now": 0.10538307108376768,
-     "change": 51.87,
+     "now": 0.08568741595942488,
+     "change": 23.48,
      "hit": null
     },
     {
@@ -1134,8 +1385,8 @@
      "name": "Kite",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
      "start": 0.06553286402514642,
-     "now": 0.06002708906332706,
-     "change": -8.4,
+     "now": 0.06086048209332378,
+     "change": -7.13,
      "hit": null
     },
     {
@@ -1144,8 +1395,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.0913661834138893,
-     "now": 0.0968138697782424,
-     "change": 5.96,
+     "now": 0.09100228133998442,
+     "change": -0.4,
      "hit": null
     },
     {
@@ -1164,8 +1415,8 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.24927907246010872,
-     "now": 0.2041247344841539,
-     "change": -18.11,
+     "now": 0.20114695892022025,
+     "change": -19.31,
      "hit": null
     },
     {
@@ -1174,8 +1425,8 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 3.6811564428362535,
-     "now": 3.947154544160205,
-     "change": 7.23,
+     "now": 4.096113066546772,
+     "change": 11.27,
      "hit": null
     },
     {
@@ -1184,8 +1435,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.31611616388910924,
-     "now": 0.24188504505711309,
-     "change": -23.48,
+     "now": 0.24596754154150186,
+     "change": -22.19,
      "hit": null
     },
     {
@@ -1194,8 +1445,8 @@
      "name": "Prom",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4120.png",
      "start": 3.7927558515532716,
-     "now": 3.744581346343464,
-     "change": -1.27,
+     "now": 3.9243783969137023,
+     "change": 3.47,
      "hit": null
     },
     {
@@ -1204,8 +1455,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.5203978561854353,
-     "now": 0.39992411861911376,
-     "change": -23.15,
+     "now": 0.3404065073211815,
+     "change": -34.59,
      "hit": null
     },
     {
@@ -1214,8 +1465,8 @@
      "name": "Monad",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/30495.png",
      "start": 0.008861153716911227,
-     "now": 0.008378083716748724,
-     "change": -5.45,
+     "now": 0.008617599465077732,
+     "change": -2.75,
      "hit": null
     }
    ],
@@ -1375,8 +1626,8 @@
      "name": "Kite",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
      "start": 0.0618627617445742,
-     "now": 0.06002708906332706,
-     "change": -2.97,
+     "now": 0.06086048209332378,
+     "change": -1.62,
      "hit": null
     },
     {
@@ -1385,8 +1636,8 @@
      "name": "Prom",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4120.png",
      "start": 3.808778927381485,
-     "now": 3.744581346343464,
-     "change": -1.69,
+     "now": 3.9243783969137023,
+     "change": 3.04,
      "hit": null
     },
     {
@@ -1395,8 +1646,8 @@
      "name": "Cap",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
      "start": 0.0936735305904543,
-     "now": 0.0968138697782424,
-     "change": 3.35,
+     "now": 0.09100228133998442,
+     "change": -2.85,
      "hit": null
     },
     {
@@ -1405,8 +1656,8 @@
      "name": "KuCoin Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2087.png",
      "start": 2.7961587804587413,
-     "now": 2.5049936727980793,
-     "change": -10.41,
+     "now": 2.554157741363223,
+     "change": -8.65,
      "hit": null
     },
     {
@@ -1415,8 +1666,8 @@
      "name": "Initia",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/33120.png",
      "start": 0.2515721607973401,
-     "now": 0.24188504505711309,
-     "change": -3.85,
+     "now": 0.24596754154150186,
+     "change": -2.23,
      "hit": null
     },
     {
@@ -1425,8 +1676,8 @@
      "name": "Cronos",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/3635.png",
      "start": 0.03470662725848983,
-     "now": 0.032225293895055816,
-     "change": -7.15,
+     "now": 0.032760764334019615,
+     "change": -5.61,
      "hit": null
     },
     {
@@ -1435,8 +1686,8 @@
      "name": "Telcoin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2394.png",
      "start": 0.0015164204534120428,
-     "now": 0.0014106390977125397,
-     "change": -6.98,
+     "now": 0.0013996663121045693,
+     "change": -7.7,
      "hit": null
     },
     {
@@ -1445,8 +1696,8 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 4.129007707664723,
-     "now": 3.947154544160205,
-     "change": -4.4,
+     "now": 4.096113066546772,
+     "change": -0.8,
      "hit": null
     },
     {
@@ -1455,8 +1706,8 @@
      "name": "Impossible Cloud Network",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
      "start": 0.4910237743502955,
-     "now": 0.39992411861911376,
-     "change": -18.55,
+     "now": 0.3404065073211815,
+     "change": -30.67,
      "hit": null
     },
     {
@@ -1465,8 +1716,8 @@
      "name": "Monad",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/30495.png",
      "start": 0.008196219029810846,
-     "now": 0.008378083716748724,
-     "change": 2.22,
+     "now": 0.008617599465077732,
+     "change": 5.14,
      "hit": null
     }
    ],
@@ -1614,11 +1865,22 @@
    "end": "2026-12-24",
    "horizon": 7,
    "model": "v2",
-   "status": "open",
-   "graded_on": null,
-   "hits": null,
-   "up": null,
-   "actual_top10": [],
+   "status": "graded",
+   "graded_on": "2026-12-24",
+   "hits": 1,
+   "up": 3,
+   "actual_top10": [
+    "STRK",
+    "USELESS",
+    "WEMIX",
+    "WLD",
+    "VVV",
+    "VIRTUAL",
+    "ENA",
+    "PUMP",
+    "EDGE",
+    "AERO"
+   ],
    "picks": [
     {
      "rank": 1,
@@ -1626,9 +1888,9 @@
      "name": "Kite",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
      "start": 0.06113541417652938,
-     "now": 0.06002708906332706,
-     "change": -1.81,
-     "hit": null
+     "now": 0.06086048209332378,
+     "change": -0.45,
+     "hit": false
     },
     {
      "rank": 2,
@@ -1636,9 +1898,9 @@
      "name": "KuCoin Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2087.png",
      "start": 2.996278523296937,
-     "now": 2.5049936727980793,
-     "change": -16.4,
-     "hit": null
+     "now": 2.554157741363223,
+     "change": -14.76,
+     "hit": false
     },
     {
      "rank": 3,
@@ -1646,9 +1908,9 @@
      "name": "Falcon Finance",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38482.png",
      "start": 0.04576932910890343,
-     "now": 0.04298603829450406,
-     "change": -6.08,
-     "hit": null
+     "now": 0.042539673123783615,
+     "change": -7.06,
+     "hit": false
     },
     {
      "rank": 4,
@@ -1656,9 +1918,9 @@
      "name": "o1.exchange",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
      "start": 0.8496228590147917,
-     "now": null,
-     "change": null,
-     "hit": null
+     "now": 0.20165319078306637,
+     "change": -76.27,
+     "hit": false
     },
     {
      "rank": 5,
@@ -1666,9 +1928,9 @@
      "name": "Telcoin",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2394.png",
      "start": 0.0016430376931563272,
-     "now": 0.0014106390977125397,
-     "change": -14.14,
-     "hit": null
+     "now": 0.0013996663121045693,
+     "change": -14.81,
+     "hit": false
     },
     {
      "rank": 6,
@@ -1676,9 +1938,9 @@
      "name": "Zcash",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/1437.png",
      "start": 660.1071100489559,
-     "now": 705.7811691267979,
-     "change": 6.92,
-     "hit": null
+     "now": 747.704194096178,
+     "change": 13.27,
+     "hit": false
     },
     {
      "rank": 7,
@@ -1686,9 +1948,9 @@
      "name": "Pieverse",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
      "start": 4.209190513392741,
-     "now": 3.947154544160205,
-     "change": -6.23,
-     "hit": null
+     "now": 4.096113066546772,
+     "change": -2.69,
+     "hit": false
     },
     {
      "rank": 8,
@@ -1696,9 +1958,9 @@
      "name": "Genius Terminal",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39841.png",
      "start": 0.2759730737339829,
-     "now": 0.2041247344841539,
-     "change": -26.03,
-     "hit": null
+     "now": 0.20114695892022025,
+     "change": -27.11,
+     "hit": false
     },
     {
      "rank": 9,
@@ -1706,9 +1968,9 @@
      "name": "Venice Token",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
      "start": 26.373201173599305,
-     "now": 30.117600029884535,
-     "change": 14.2,
-     "hit": null
+     "now": 34.12492304736316,
+     "change": 29.39,
+     "hit": true
     },
     {
      "rank": 10,
@@ -1716,9 +1978,9 @@
      "name": "Pons",
      "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40938.png",
      "start": 0.1376414175581533,
-     "now": 0.12832599066811437,
-     "change": -6.77,
-     "hit": null
+     "now": 0.141209680137695,
+     "change": 2.59,
+     "hit": false
     }
    ],
    "light": {
@@ -1726,8 +1988,8 @@
     "btc7": -12.78,
     "as_of": "2026-12-17"
    },
-   "basket": null,
-   "btc": null
+   "basket": -0.10090000000000002,
+   "btc": 0.05657560899097169
   },
   {
    "date": "2026-12-16",
@@ -10374,268 +10636,6 @@
    },
    "basket": -0.09781999999999999,
    "btc": -0.13718915661208053
-  },
-  {
-   "date": "2026-11-13",
-   "end": "2026-11-16",
-   "horizon": 3,
-   "model": "3d-tuned",
-   "status": "graded",
-   "graded_on": "2026-11-16",
-   "hits": 3,
-   "up": 3,
-   "actual_top10": [
-    "PIEVERSE",
-    "FF",
-    "VVV",
-    "SENT",
-    "KITE",
-    "DOG",
-    "PROM",
-    "TEL",
-    "O",
-    "M"
-   ],
-   "picks": [
-    {
-     "rank": 1,
-     "symbol": "AIOT",
-     "name": "OKZOO",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36319.png",
-     "start": 0.1632873158080876,
-     "now": 0.13071950940953478,
-     "change": -19.95,
-     "hit": false
-    },
-    {
-     "rank": 2,
-     "symbol": "0G",
-     "name": "0G",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38337.png",
-     "start": 0.16264352177581248,
-     "now": 0.12109825208258113,
-     "change": -25.54,
-     "hit": false
-    },
-    {
-     "rank": 3,
-     "symbol": "PIEVERSE",
-     "name": "Pieverse",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
-     "start": 1.6682810118919975,
-     "now": 1.902798981634535,
-     "change": 14.06,
-     "hit": true
-    },
-    {
-     "rank": 4,
-     "symbol": "O",
-     "name": "o1.exchange",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40092.png",
-     "start": 0.506097729659742,
-     "now": 0.5146177265904385,
-     "change": 1.68,
-     "hit": true
-    },
-    {
-     "rank": 5,
-     "symbol": "KITE",
-     "name": "Kite",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
-     "start": 0.12768021984942948,
-     "now": 0.13231757661965574,
-     "change": 3.63,
-     "hit": true
-    },
-    {
-     "rank": 6,
-     "symbol": "CAP",
-     "name": "Cap",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/40531.png",
-     "start": 0.10818140159130459,
-     "now": 0.10575798076263813,
-     "change": -2.24,
-     "hit": false
-    },
-    {
-     "rank": 7,
-     "symbol": "JUP",
-     "name": "Jupiter",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/29210.png",
-     "start": 0.2647936593563746,
-     "now": 0.2571925237225635,
-     "change": -2.87,
-     "hit": false
-    },
-    {
-     "rank": 8,
-     "symbol": "MET",
-     "name": "Meteora",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38353.png",
-     "start": 0.29158401876809825,
-     "now": 0.2657549584331883,
-     "change": -8.86,
-     "hit": false
-    },
-    {
-     "rank": 9,
-     "symbol": "BEAM",
-     "name": "Beam",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/28298.png",
-     "start": 0.0044315146717532885,
-     "now": 0.004199381314988872,
-     "change": -5.24,
-     "hit": false
-    },
-    {
-     "rank": 10,
-     "symbol": "EDGE",
-     "name": "edgeX",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/39720.png",
-     "start": 0.3414403000274581,
-     "now": 0.27956603218414783,
-     "change": -18.12,
-     "hit": false
-    }
-   ],
-   "light": {
-    "state": "caution",
-    "btc7": -6.07,
-    "as_of": "2026-11-13"
-   },
-   "basket": -0.06645,
-   "btc": -0.06617290764910322
-  },
-  {
-   "date": "2026-11-13",
-   "end": "2026-11-20",
-   "horizon": 7,
-   "model": "v2",
-   "status": "graded",
-   "graded_on": "2026-11-20",
-   "hits": 3,
-   "up": 4,
-   "actual_top10": [
-    "PIEVERSE",
-    "ICNT",
-    "SENT",
-    "LUNC",
-    "FF",
-    "O",
-    "PROM",
-    "VVV",
-    "M",
-    "GENIUS"
-   ],
-   "picks": [
-    {
-     "rank": 1,
-     "symbol": "AIOT",
-     "name": "OKZOO",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36319.png",
-     "start": 0.1632873158080876,
-     "now": 0.08161132324038732,
-     "change": -50.02,
-     "hit": false
-    },
-    {
-     "rank": 2,
-     "symbol": "ICNT",
-     "name": "Impossible Cloud Network",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/37070.png",
-     "start": 0.28822004153134445,
-     "now": 0.43548581751806203,
-     "change": 51.09,
-     "hit": true
-    },
-    {
-     "rank": 3,
-     "symbol": "PROM",
-     "name": "Prom",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/4120.png",
-     "start": 5.0299665934344695,
-     "now": 5.4552902467234,
-     "change": 8.46,
-     "hit": true
-    },
-    {
-     "rank": 4,
-     "symbol": "XCN",
-     "name": "Onyxcoin",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/18679.png",
-     "start": 0.0032300458916016887,
-     "now": 0.0030058381035384042,
-     "change": -6.94,
-     "hit": false
-    },
-    {
-     "rank": 5,
-     "symbol": "NFT",
-     "name": "AINFT",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/9816.png",
-     "start": 1.9670925075259335e-07,
-     "now": 1.9060647770151268e-07,
-     "change": -3.1,
-     "hit": false
-    },
-    {
-     "rank": 6,
-     "symbol": "TAG",
-     "name": "Tagger",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/34958.png",
-     "start": 0.0006567290014888151,
-     "now": 0.000472899026937505,
-     "change": -27.99,
-     "hit": false
-    },
-    {
-     "rank": 7,
-     "symbol": "TEL",
-     "name": "Telcoin",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/2394.png",
-     "start": 0.001420356784964948,
-     "now": 0.0014603535297011347,
-     "change": 2.82,
-     "hit": false
-    },
-    {
-     "rank": 8,
-     "symbol": "WAL",
-     "name": "Walrus",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/36119.png",
-     "start": 0.026529245624680158,
-     "now": 0.023326211816727234,
-     "change": -12.07,
-     "hit": false
-    },
-    {
-     "rank": 9,
-     "symbol": "RSR",
-     "name": "Reserve Rights",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/3964.png",
-     "start": 0.0014667996590099334,
-     "now": 0.0012554252743515763,
-     "change": -14.41,
-     "hit": false
-    },
-    {
-     "rank": 10,
-     "symbol": "PIEVERSE",
-     "name": "Pieverse",
-     "image": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
-     "start": 1.6682810118919975,
-     "now": 2.6806657033229375,
-     "change": 60.68,
-     "hit": true
-    }
-   ],
-   "light": {
-    "state": "caution",
-    "btc7": -6.07,
-    "as_of": "2026-11-13"
-   },
-   "basket": 0.005520000000000002,
-   "btc": -0.10742795711028075
   }
  ]
 }
