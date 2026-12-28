@@ -1,15 +1,15 @@
 {
  "api_version": "1.0",
- "generated_at": "2026-12-27T11:33:41Z",
+ "generated_at": "2026-12-28T11:33:25Z",
  "source": "CoinMarketCap",
  "disclaimer": "Research data from a public experiment, not financial advice. Crypto is volatile and can go to zero. Past results do not guarantee future returns. Use as one input next to your own judgement and risk limits.",
  "docs": "api.html",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "market_light": {
   "state": "trade",
   "label": "TRADE",
-  "btc_change_7d_pct": 4.8,
-  "as_of": "2026-12-27",
+  "btc_change_7d_pct": 6.11,
+  "as_of": "2026-12-28",
   "rule": "TRADE when Bitcoin's 7-day change is >= 0, CAUTION when it is negative.",
   "evidence": {
    "applies_to": "7-day calls (no measurable effect on 3-day calls in testing)",
@@ -20,327 +20,327 @@
   }
  },
  "market_sentiment": {
-  "fear_greed": 12.0,
+  "fear_greed": 13.0,
   "fear_greed_7d_ago": 8.0,
   "label": "Extreme fear",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "source": "CoinMarketCap Fear & Greed index (market-wide, not per coin)"
  },
  "calls_7d": {
   "horizon_days": 7,
-  "date": "2026-12-27",
-  "grades_on": "2027-01-03",
+  "date": "2026-12-28",
+  "grades_on": "2027-01-04",
   "status": "main signal: beat comparable coins after costs in a held-out year (see proof.html)",
   "model": "model v2 (18 signals + market regime, logistic regression)",
   "how_to_read": "Buy-and-hold idea for the window: the 10 coins the model rates most likely to be among the top-10 gainers of ~200 coins by the end date. Hold all 10 in equal size; returns come from a few big winners. score = model rating (7-day: chance in % of finishing top-10, 3-day: 0-100 index). rsi = Ichnora's 14-day RSI from daily closes, the one the model uses; rsi_cmc = CoinMarketCap's own RSI over 7, 14 and 21 periods, for reference only.",
   "picks": [
    {
     "rank": 1,
-    "symbol": "SKYAI",
-    "name": "SKYAI",
-    "cmc_slug": "skyai",
-    "price_at_call": 0.10857210189564608,
-    "score": 18.94,
-    "rsi": 60.7,
-    "rsi_cmc": null,
-    "change_24h_pct": 4.32,
-    "change_7d_pct": 15.04
+    "symbol": "PROM",
+    "name": "Prom",
+    "cmc_slug": "prom",
+    "price_at_call": 4.25152918305909,
+    "score": 18.83,
+    "rsi": 45.1,
+    "rsi_cmc": {
+     "rsi7": 53.24,
+     "rsi14": 50.01,
+     "rsi21": 49.04
+    },
+    "change_24h_pct": 1.19,
+    "change_7d_pct": 16.14
    },
    {
     "rank": 2,
-    "symbol": "FIGHT",
-    "name": "FIGHT",
-    "cmc_slug": "fight-id",
-    "price_at_call": 0.02142143630267923,
-    "score": 15.58,
-    "rsi": 35.3,
-    "rsi_cmc": {
-     "rsi7": 83.0,
-     "rsi14": 80.65,
-     "rsi21": 79.7
-    },
-    "change_24h_pct": -4.38,
-    "change_7d_pct": -40.17
+    "symbol": "RIVER",
+    "name": "River",
+    "cmc_slug": "river",
+    "price_at_call": 1.4113692017311745,
+    "score": 18.36,
+    "rsi": 64.4,
+    "rsi_cmc": null,
+    "change_24h_pct": 14.1,
+    "change_7d_pct": 29.59
    },
    {
     "rank": 3,
+    "symbol": "INIT",
+    "name": "Initia",
+    "cmc_slug": "initia",
+    "price_at_call": 0.24245527305910794,
+    "score": 18.35,
+    "rsi": 61.1,
+    "rsi_cmc": null,
+    "change_24h_pct": 2.16,
+    "change_7d_pct": -24.69
+   },
+   {
+    "rank": 4,
+    "symbol": "SKYAI",
+    "name": "SKYAI",
+    "cmc_slug": "skyai",
+    "price_at_call": 0.07412685428036528,
+    "score": 16.69,
+    "rsi": 58.0,
+    "rsi_cmc": null,
+    "change_24h_pct": -31.74,
+    "change_7d_pct": -8.84
+   },
+   {
+    "rank": 5,
     "symbol": "CAP",
     "name": "Cap",
     "cmc_slug": "cap-app",
-    "price_at_call": 0.10859155878400953,
-    "score": 14.87,
-    "rsi": 35.1,
+    "price_at_call": 0.0989531222388159,
+    "score": 15.96,
+    "rsi": 32.0,
     "rsi_cmc": {
      "rsi7": 72.19,
      "rsi14": 60.06,
      "rsi21": 56.82
     },
-    "change_24h_pct": 1.01,
-    "change_7d_pct": 18.82
-   },
-   {
-    "rank": 4,
-    "symbol": "GENIUS",
-    "name": "Genius Terminal",
-    "cmc_slug": "genius-terminal",
-    "price_at_call": 0.20554181400068314,
-    "score": 14.27,
-    "rsi": 34.6,
-    "rsi_cmc": null,
-    "change_24h_pct": -3.92,
-    "change_7d_pct": -10.68
-   },
-   {
-    "rank": 5,
-    "symbol": "SUPER",
-    "name": "SuperVerse",
-    "cmc_slug": "superverse",
-    "price_at_call": 0.1000975401629123,
-    "score": 14.18,
-    "rsi": 58.9,
-    "rsi_cmc": {
-     "rsi7": 35.76,
-     "rsi14": 33.29,
-     "rsi21": 34.27
-    },
-    "change_24h_pct": 1.92,
-    "change_7d_pct": 8.29
+    "change_24h_pct": -8.88,
+    "change_7d_pct": 7.78
    },
    {
     "rank": 6,
-    "symbol": "WEMIX",
-    "name": "WEMIX",
-    "cmc_slug": "wemix",
-    "price_at_call": 0.15013125747740405,
-    "score": 14.12,
-    "rsi": 70.4,
-    "rsi_cmc": null,
-    "change_24h_pct": -0.15,
-    "change_7d_pct": -13.11
+    "symbol": "FIGHT",
+    "name": "FIGHT",
+    "cmc_slug": "fight-id",
+    "price_at_call": 0.018902715108986126,
+    "score": 15.03,
+    "rsi": 17.1,
+    "rsi_cmc": {
+     "rsi7": 83.0,
+     "rsi14": 80.65,
+     "rsi21": 79.7
+    },
+    "change_24h_pct": -11.82,
+    "change_7d_pct": -48.9
    },
    {
     "rank": 7,
+    "symbol": "WEMIX",
+    "name": "WEMIX",
+    "cmc_slug": "wemix",
+    "price_at_call": 0.142401729828795,
+    "score": 13.71,
+    "rsi": 69.4,
+    "rsi_cmc": null,
+    "change_24h_pct": -5.15,
+    "change_7d_pct": -11.59
+   },
+   {
+    "rank": 8,
     "symbol": "ICNT",
     "name": "Impossible Cloud Network",
     "cmc_slug": "impossible-cloud-network",
-    "price_at_call": 0.21643848043764366,
-    "score": 13.63,
-    "rsi": 45.9,
+    "price_at_call": 0.2644503666207457,
+    "score": 13.14,
+    "rsi": 37.3,
     "rsi_cmc": {
      "rsi7": 49.81,
      "rsi14": 49.67,
      "rsi21": 50.76
     },
-    "change_24h_pct": -11.08,
-    "change_7d_pct": -58.36
-   },
-   {
-    "rank": 8,
-    "symbol": "USELESS",
-    "name": "Useless Coin",
-    "cmc_slug": "theuselesscoin",
-    "price_at_call": 0.12526136641220972,
-    "score": 13.37,
-    "rsi": 73.7,
-    "rsi_cmc": {
-     "rsi7": 45.77,
-     "rsi14": 43.13,
-     "rsi21": 42.25
-    },
-    "change_24h_pct": -1.75,
-    "change_7d_pct": 2.23
+    "change_24h_pct": 22.55,
+    "change_7d_pct": -37.63
    },
    {
     "rank": 9,
-    "symbol": "CKB",
-    "name": "Nervos Network",
-    "cmc_slug": "nervos-network",
-    "price_at_call": 0.0012927834832721723,
-    "score": 13.17,
-    "rsi": 54.3,
-    "rsi_cmc": {
-     "rsi7": 61.73,
-     "rsi14": 61.09,
-     "rsi21": 59.19
-    },
-    "change_24h_pct": 3.13,
-    "change_7d_pct": -11.19
-   },
-   {
-    "rank": 10,
     "symbol": "EDGE",
     "name": "edgeX",
     "cmc_slug": "edgex",
-    "price_at_call": 0.23363658088964656,
-    "score": 12.9,
-    "rsi": 68.7,
+    "price_at_call": 0.21727375679518174,
+    "score": 12.71,
+    "rsi": 66.8,
     "rsi_cmc": {
      "rsi7": 37.73,
      "rsi14": 35.63,
      "rsi21": 36.57
     },
-    "change_24h_pct": 1.29,
-    "change_7d_pct": 14.79
+    "change_24h_pct": -7.02,
+    "change_7d_pct": 3.29
+   },
+   {
+    "rank": 10,
+    "symbol": "MON",
+    "name": "Monad",
+    "cmc_slug": "monad",
+    "price_at_call": 0.008782101530093041,
+    "score": 12.39,
+    "rsi": 66.5,
+    "rsi_cmc": {
+     "rsi7": 18.88,
+     "rsi14": 22.88,
+     "rsi21": 26.37
+    },
+    "change_24h_pct": -1.74,
+    "change_7d_pct": 11.69
    }
   ]
  },
  "calls_3d": {
   "horizon_days": 3,
-  "date": "2026-12-27",
-  "grades_on": "2026-12-30",
+  "date": "2026-12-28",
+  "grades_on": "2026-12-31",
   "status": "experimental: no reliable edge over comparable coins after realistic (1%) trading costs; use as a watchlist",
   "model": "5-signal formula with weights tuned on 3 years of CMC data",
   "how_to_read": "Buy-and-hold idea for the window: the 10 coins the model rates most likely to be among the top-10 gainers of ~200 coins by the end date. Hold all 10 in equal size; returns come from a few big winners. score = model rating (7-day: chance in % of finishing top-10, 3-day: 0-100 index). rsi = Ichnora's 14-day RSI from daily closes, the one the model uses; rsi_cmc = CoinMarketCap's own RSI over 7, 14 and 21 periods, for reference only.",
   "picks": [
    {
     "rank": 1,
-    "symbol": "STRK",
-    "name": "Starknet",
-    "cmc_slug": "starknet-token",
-    "price_at_call": 0.06404165214491214,
-    "score": 90.06,
-    "rsi": 71.6,
-    "rsi_cmc": {
-     "rsi7": 49.95,
-     "rsi14": 52.17,
-     "rsi21": 51.34
-    },
-    "change_24h_pct": 6.18,
-    "change_7d_pct": 27.36
+    "symbol": "RIVER",
+    "name": "River",
+    "cmc_slug": "river",
+    "price_at_call": 1.4113692017311745,
+    "score": 88.22,
+    "rsi": 72.7,
+    "rsi_cmc": null,
+    "change_24h_pct": 14.1,
+    "change_7d_pct": 29.59
    },
    {
     "rank": 2,
-    "symbol": "PIEVERSE",
-    "name": "Pieverse",
-    "cmc_slug": "pieverse",
-    "price_at_call": 4.648559885085088,
-    "score": 86.81,
-    "rsi": 46.5,
-    "rsi_cmc": {
-     "rsi7": 74.54,
-     "rsi14": 68.42,
-     "rsi21": 67.15
-    },
-    "change_24h_pct": 12.1,
-    "change_7d_pct": 22.2
-   },
-   {
-    "rank": 3,
-    "symbol": "SKYAI",
-    "name": "SKYAI",
-    "cmc_slug": "skyai",
-    "price_at_call": 0.10857210189564608,
-    "score": 82.87,
-    "rsi": 60.1,
-    "rsi_cmc": null,
-    "change_24h_pct": 4.32,
-    "change_7d_pct": 15.04
-   },
-   {
-    "rank": 4,
-    "symbol": "CAP",
-    "name": "Cap",
-    "cmc_slug": "cap-app",
-    "price_at_call": 0.10859155878400953,
-    "score": 79.58,
-    "rsi": 35.6,
-    "rsi_cmc": {
-     "rsi7": 72.19,
-     "rsi14": 60.06,
-     "rsi21": 56.82
-    },
-    "change_24h_pct": 1.01,
-    "change_7d_pct": 18.82
-   },
-   {
-    "rank": 5,
     "symbol": "ZEC",
     "name": "Zcash",
     "cmc_slug": "zcash",
-    "price_at_call": 804.4709990896984,
-    "score": 78.69,
-    "rsi": 57.0,
+    "price_at_call": 778.5967227294867,
+    "score": 75.08,
+    "rsi": 63.9,
     "rsi_cmc": {
      "rsi7": 41.24,
      "rsi14": 42.19,
      "rsi21": 42.3
     },
-    "change_24h_pct": -0.08,
-    "change_7d_pct": 20.06
+    "change_24h_pct": -3.21,
+    "change_7d_pct": 19.7
    },
    {
-    "rank": 6,
+    "rank": 3,
     "symbol": "PROM",
     "name": "Prom",
     "cmc_slug": "prom",
-    "price_at_call": 4.201020097624101,
-    "score": 77.63,
-    "rsi": 42.0,
+    "price_at_call": 4.25152918305909,
+    "score": 74.26,
+    "rsi": 45.5,
     "rsi_cmc": {
      "rsi7": 53.24,
      "rsi14": 50.01,
      "rsi21": 49.04
     },
-    "change_24h_pct": 8.6,
-    "change_7d_pct": 10.58
+    "change_24h_pct": 1.19,
+    "change_7d_pct": 16.14
+   },
+   {
+    "rank": 4,
+    "symbol": "PIEVERSE",
+    "name": "Pieverse",
+    "cmc_slug": "pieverse",
+    "price_at_call": 4.482958392056531,
+    "score": 73.0,
+    "rsi": 43.6,
+    "rsi_cmc": {
+     "rsi7": 74.54,
+     "rsi14": 68.42,
+     "rsi21": 67.15
+    },
+    "change_24h_pct": -3.54,
+    "change_7d_pct": 16.63
+   },
+   {
+    "rank": 5,
+    "symbol": "JTO",
+    "name": "Jito",
+    "cmc_slug": "jito",
+    "price_at_call": 0.16147286714860704,
+    "score": 70.36,
+    "rsi": 55.4,
+    "rsi_cmc": {
+     "rsi7": 19.32,
+     "rsi14": 22.79,
+     "rsi21": 26.55
+    },
+    "change_24h_pct": -2.08,
+    "change_7d_pct": 12.87
+   },
+   {
+    "rank": 6,
+    "symbol": "PUMP",
+    "name": "Pump.fun",
+    "cmc_slug": "pump-fun",
+    "price_at_call": 0.003112833708736428,
+    "score": 69.71,
+    "rsi": 70.1,
+    "rsi_cmc": {
+     "rsi7": 42.86,
+     "rsi14": 39.61,
+     "rsi21": 39.23
+    },
+    "change_24h_pct": -0.56,
+    "change_7d_pct": 14.32
    },
    {
     "rank": 7,
-    "symbol": "SENT",
-    "name": "Sentient",
-    "cmc_slug": "sentient",
-    "price_at_call": 0.028715699090572047,
-    "score": 75.49,
-    "rsi": 56.0,
-    "rsi_cmc": null,
-    "change_24h_pct": 7.05,
-    "change_7d_pct": 12.19
-   },
-   {
-    "rank": 8,
-    "symbol": "CC",
-    "name": "Canton",
-    "cmc_slug": "canton-network",
-    "price_at_call": 0.09071576344538966,
-    "score": 74.11,
-    "rsi": 77.9,
-    "rsi_cmc": null,
-    "change_24h_pct": -1.44,
-    "change_7d_pct": 18.91
-   },
-   {
-    "rank": 9,
-    "symbol": "EDGE",
-    "name": "edgeX",
-    "cmc_slug": "edgex",
-    "price_at_call": 0.23363658088964656,
-    "score": 73.41,
-    "rsi": 69.0,
-    "rsi_cmc": {
-     "rsi7": 37.73,
-     "rsi14": 35.63,
-     "rsi21": 36.57
-    },
-    "change_24h_pct": 1.29,
-    "change_7d_pct": 14.79
-   },
-   {
-    "rank": 10,
     "symbol": "COW",
     "name": "CoW Protocol",
     "cmc_slug": "cow-protocol",
-    "price_at_call": 0.11155290268226073,
-    "score": 72.99,
-    "rsi": 83.1,
+    "price_at_call": 0.11437070372597744,
+    "score": 68.79,
+    "rsi": 89.1,
     "rsi_cmc": null,
-    "change_24h_pct": -1.92,
-    "change_7d_pct": 11.98
+    "change_24h_pct": 2.53,
+    "change_7d_pct": 14.4
+   },
+   {
+    "rank": 8,
+    "symbol": "MON",
+    "name": "Monad",
+    "cmc_slug": "monad",
+    "price_at_call": 0.008782101530093041,
+    "score": 68.11,
+    "rsi": 63.5,
+    "rsi_cmc": {
+     "rsi7": 18.88,
+     "rsi14": 22.88,
+     "rsi21": 26.37
+    },
+    "change_24h_pct": -1.74,
+    "change_7d_pct": 11.69
+   },
+   {
+    "rank": 9,
+    "symbol": "CC",
+    "name": "Canton",
+    "cmc_slug": "canton-network",
+    "price_at_call": 0.08616139796903906,
+    "score": 66.36,
+    "rsi": 70.1,
+    "rsi_cmc": null,
+    "change_24h_pct": -5.0,
+    "change_7d_pct": 12.99
+   },
+   {
+    "rank": 10,
+    "symbol": "RUNE",
+    "name": "THORChain",
+    "cmc_slug": "thorchain",
+    "price_at_call": 0.4843819077273066,
+    "score": 66.0,
+    "rsi": 71.2,
+    "rsi_cmc": {
+     "rsi7": 35.63,
+     "rsi14": 37.61,
+     "rsi21": 39.3
+    },
+    "change_24h_pct": -1.26,
+    "change_7d_pct": 11.54
    }
   ]
  },
  "rebound": {
-  "date": "2026-12-27",
-  "coins_on_radar": 28,
+  "date": "2026-12-28",
+  "coins_on_radar": 37,
   "definition": "Top-200 coins down 25%+ over 30 days. comeback_score = rank (0-100) among today's declining coins of the model's chance to get back to the price of 30 days ago within 60 days.",
   "verdicts": {
    "comeback": "top 30% of comeback scores",
@@ -349,92 +349,125 @@
   },
   "comeback_candidates": [
    {
-    "symbol": "ATH",
-    "name": "Aethir",
-    "cmc_slug": "aethir",
+    "symbol": "SOON",
+    "name": "SOON",
+    "cmc_slug": "soon",
     "verdict": "comeback",
-    "comeback_score": 98.2,
-    "change_30d_pct": -25.74,
-    "from_90d_high_pct": -64.84,
-    "rise_needed_to_recover_pct": 34.86,
-    "price": 0.0027313152783390126
+    "comeback_score": 98.6,
+    "change_30d_pct": -25.64,
+    "from_90d_high_pct": -62.88,
+    "rise_needed_to_recover_pct": 36.77,
+    "price": 0.17946703744041512
    },
    {
-    "symbol": "JTO",
-    "name": "Jito",
-    "cmc_slug": "jito",
+    "symbol": "DEXE",
+    "name": "DeXe",
+    "cmc_slug": "dexe",
     "verdict": "comeback",
-    "comeback_score": 94.6,
-    "change_30d_pct": -27.18,
-    "from_90d_high_pct": -71.96,
-    "rise_needed_to_recover_pct": 39.53,
-    "price": 0.16489333710280143
+    "comeback_score": 95.9,
+    "change_30d_pct": -25.8,
+    "from_90d_high_pct": -57.25,
+    "rise_needed_to_recover_pct": 37.29,
+    "price": 0.809549010950892
    },
    {
     "symbol": "FLUID",
     "name": "Fluid",
     "cmc_slug": "instadapp",
     "verdict": "comeback",
-    "comeback_score": 91.1,
-    "change_30d_pct": -26.74,
-    "from_90d_high_pct": -55.52,
-    "rise_needed_to_recover_pct": 37.36,
-    "price": 1.1104815864223134
+    "comeback_score": 93.2,
+    "change_30d_pct": -28.15,
+    "from_90d_high_pct": -57.11,
+    "rise_needed_to_recover_pct": 43.44,
+    "price": 1.0454013057928662
+   },
+   {
+    "symbol": "CRV",
+    "name": "Curve DAO Token",
+    "cmc_slug": "curve-dao-token",
+    "verdict": "comeback",
+    "comeback_score": 90.5,
+    "change_30d_pct": -25.15,
+    "from_90d_high_pct": -66.74,
+    "rise_needed_to_recover_pct": 38.16,
+    "price": 0.1289794588922398
+   },
+   {
+    "symbol": "JTO",
+    "name": "Jito",
+    "cmc_slug": "jito",
+    "verdict": "comeback",
+    "comeback_score": 87.8,
+    "change_30d_pct": -32.66,
+    "from_90d_high_pct": -72.21,
+    "rise_needed_to_recover_pct": 48.86,
+    "price": 0.16148647446716907
+   },
+   {
+    "symbol": "RSR",
+    "name": "Reserve Rights",
+    "cmc_slug": "reserve-rights",
+    "verdict": "comeback",
+    "comeback_score": 85.1,
+    "change_30d_pct": -26.72,
+    "from_90d_high_pct": -57.46,
+    "rise_needed_to_recover_pct": 41.54,
+    "price": 0.0009046747369773503
+   },
+   {
+    "symbol": "IMX",
+    "name": "Immutable",
+    "cmc_slug": "immutable-x",
+    "verdict": "comeback",
+    "comeback_score": 82.4,
+    "change_30d_pct": -26.93,
+    "from_90d_high_pct": -65.58,
+    "rise_needed_to_recover_pct": 37.42,
+    "price": 0.06846022292860972
+   },
+   {
+    "symbol": "IOTA",
+    "name": "IOTA",
+    "cmc_slug": "iota",
+    "verdict": "comeback",
+    "comeback_score": 79.7,
+    "change_30d_pct": -27.82,
+    "from_90d_high_pct": -60.15,
+    "rise_needed_to_recover_pct": 41.63,
+    "price": 0.023038658254121314
+   },
+   {
+    "symbol": "GLM",
+    "name": "Golem",
+    "cmc_slug": "golem-network-tokens",
+    "verdict": "comeback",
+    "comeback_score": 77.0,
+    "change_30d_pct": -25.8,
+    "from_90d_high_pct": -46.76,
+    "rise_needed_to_recover_pct": 38.05,
+    "price": 0.07024555282555335
    },
    {
     "symbol": "CHZ",
     "name": "Chiliz",
     "cmc_slug": "chiliz",
     "verdict": "comeback",
-    "comeback_score": 87.5,
-    "change_30d_pct": -27.75,
-    "from_90d_high_pct": -61.6,
-    "rise_needed_to_recover_pct": 38.95,
-    "price": 0.006509495627122161
-   },
-   {
-    "symbol": "TIA",
-    "name": "Celestia",
-    "cmc_slug": "celestia",
-    "verdict": "comeback",
-    "comeback_score": 83.9,
-    "change_30d_pct": -27.97,
-    "from_90d_high_pct": -64.79,
-    "rise_needed_to_recover_pct": 38.35,
-    "price": 0.24298773304354826
-   },
-   {
-    "symbol": "EIGEN",
-    "name": "EigenCloud",
-    "cmc_slug": "eigencloud",
-    "verdict": "comeback",
-    "comeback_score": 80.4,
-    "change_30d_pct": -37.31,
-    "from_90d_high_pct": -74.88,
-    "rise_needed_to_recover_pct": 59.18,
-    "price": 0.06958878916859464
+    "comeback_score": 74.3,
+    "change_30d_pct": -30.96,
+    "from_90d_high_pct": -62.43,
+    "rise_needed_to_recover_pct": 45.59,
+    "price": 0.006362512019326193
    },
    {
     "symbol": "GENIUS",
     "name": "Genius Terminal",
     "cmc_slug": "genius-terminal",
     "verdict": "comeback",
-    "comeback_score": 76.8,
-    "change_30d_pct": -26.87,
-    "from_90d_high_pct": -41.17,
-    "rise_needed_to_recover_pct": 35.37,
-    "price": 0.2055416181079841
-   },
-   {
-    "symbol": "KMNO",
-    "name": "Kamino",
-    "cmc_slug": "kamino-finance",
-    "verdict": "comeback",
-    "comeback_score": 73.2,
-    "change_30d_pct": -30.37,
-    "from_90d_high_pct": -66.38,
-    "rise_needed_to_recover_pct": 38.4,
-    "price": 0.016967313767537618
+    "comeback_score": 71.6,
+    "change_30d_pct": -25.68,
+    "from_90d_high_pct": -41.34,
+    "rise_needed_to_recover_pct": 48.19,
+    "price": 0.18420186753715076
    }
   ]
  }
